@@ -191,4 +191,3 @@ NIST SP 800-82 Rev.3 特別重視 OT 的 Performance、Reliability、Safety。20
 例如，TLS 不只是使用 AES 加密資料，也涉及身分驗證與安全金鑰建立。只有加密而沒有正確驗證通訊對象，仍可能產生安全問題。
 
 官方 CEH v13 課程另涵蓋 Blockchain、Quantum Cryptography 與密碼分析工具。後量子密碼學則可額外認識 NIST 於 2024 年發布的 FIPS 203、204、205，這些是現代延伸知識，不應誤認為 CEH Blueprint 獨立配置了相關題數。[eccouncil.org](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/)[csrc.nist.gov](https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved)
-
