@@ -48,7 +48,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M01"
+      "source_section": "三/M01",
+      "concept_ids": [
+        "M01-01"
+      ],
+      "display_ids": [
+        "CEH M01-01"
+      ]
     },
     {
       "unit_id": "CEH26-M01-C02",
@@ -65,7 +71,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M01"
+      "source_section": "三/M01",
+      "concept_ids": [
+        "M01-02"
+      ],
+      "display_ids": [
+        "CEH M01-02"
+      ]
     },
     {
       "unit_id": "CEH26-M01-C03",
@@ -82,7 +94,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M01"
+      "source_section": "三/M01",
+      "concept_ids": [
+        "M01-03"
+      ],
+      "display_ids": [
+        "CEH M01-03"
+      ]
     },
     {
       "unit_id": "CEH26-M01-C04",
@@ -99,7 +117,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M01"
+      "source_section": "三/M01",
+      "concept_ids": [
+        "M01-04"
+      ],
+      "display_ids": [
+        "CEH M01-04"
+      ]
     },
     {
       "unit_id": "CEH26-M01-C05",
@@ -116,7 +140,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M01"
+      "source_section": "三/M01",
+      "concept_ids": [
+        "M01-05"
+      ],
+      "display_ids": [
+        "CEH M01-05"
+      ]
     },
     {
       "unit_id": "CEH26-M01-C06",
@@ -133,7 +163,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M01"
+      "source_section": "三/M01",
+      "concept_ids": [
+        "M01-06"
+      ],
+      "display_ids": [
+        "CEH M01-06"
+      ]
     },
     {
       "unit_id": "CEH26-M01-C07",
@@ -150,7 +186,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M01"
+      "source_section": "三/M01",
+      "concept_ids": [
+        "M01-07"
+      ],
+      "display_ids": [
+        "CEH M01-07"
+      ]
     },
     {
       "unit_id": "CEH26-M09-C01",
@@ -167,7 +209,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M09"
+      "source_section": "三/M09",
+      "concept_ids": [
+        "M09-01"
+      ],
+      "display_ids": [
+        "CEH M09-01"
+      ]
     },
     {
       "unit_id": "CEH26-M09-C02",
@@ -184,7 +232,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M09"
+      "source_section": "三/M09",
+      "concept_ids": [
+        "M09-02"
+      ],
+      "display_ids": [
+        "CEH M09-02"
+      ]
     },
     {
       "unit_id": "CEH26-M09-C03",
@@ -201,7 +255,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M09"
+      "source_section": "三/M09",
+      "concept_ids": [
+        "M09-03"
+      ],
+      "display_ids": [
+        "CEH M09-03"
+      ]
     },
     {
       "unit_id": "CEH26-M09-C04",
@@ -218,7 +278,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M09"
+      "source_section": "三/M09",
+      "concept_ids": [
+        "M09-04"
+      ],
+      "display_ids": [
+        "CEH M09-04"
+      ]
     },
     {
       "unit_id": "CEH26-M09-C05",
@@ -235,7 +301,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M09"
+      "source_section": "三/M09",
+      "concept_ids": [
+        "M09-05"
+      ],
+      "display_ids": [
+        "CEH M09-05"
+      ]
     },
     {
       "unit_id": "CEH26-M09-C06",
@@ -252,7 +324,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M09"
+      "source_section": "三/M09",
+      "concept_ids": [
+        "M09-06"
+      ],
+      "display_ids": [
+        "CEH M09-06"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C01",
@@ -269,7 +347,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-01"
+      ],
+      "display_ids": [
+        "CEH M02-01"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C02",
@@ -286,7 +370,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-02"
+      ],
+      "display_ids": [
+        "CEH M02-02"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C03",
@@ -303,7 +393,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-03"
+      ],
+      "display_ids": [
+        "CEH M02-03"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C04",
@@ -320,7 +416,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-04"
+      ],
+      "display_ids": [
+        "CEH M02-04"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C05",
@@ -337,7 +439,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-05"
+      ],
+      "display_ids": [
+        "CEH M02-05"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C06",
@@ -354,7 +462,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-06"
+      ],
+      "display_ids": [
+        "CEH M02-06"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C07",
@@ -371,7 +485,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-07"
+      ],
+      "display_ids": [
+        "CEH M02-07"
+      ]
     },
     {
       "unit_id": "CEH26-M02-C08",
@@ -388,7 +508,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M02"
+      "source_section": "三/M02",
+      "concept_ids": [
+        "M02-08"
+      ],
+      "display_ids": [
+        "CEH M02-08"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C01",
@@ -405,7 +531,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-01"
+      ],
+      "display_ids": [
+        "CEH M03-01"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C02",
@@ -422,7 +554,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-02"
+      ],
+      "display_ids": [
+        "CEH M03-02"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C03",
@@ -439,7 +577,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-03"
+      ],
+      "display_ids": [
+        "CEH M03-03"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C04",
@@ -456,7 +600,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-04"
+      ],
+      "display_ids": [
+        "CEH M03-04"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C05",
@@ -473,7 +623,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-05"
+      ],
+      "display_ids": [
+        "CEH M03-05"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C06",
@@ -490,7 +646,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-06"
+      ],
+      "display_ids": [
+        "CEH M03-06"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C07",
@@ -507,7 +669,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-07"
+      ],
+      "display_ids": [
+        "CEH M03-07"
+      ]
     },
     {
       "unit_id": "CEH26-M03-C08",
@@ -524,7 +692,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M03"
+      "source_section": "三/M03",
+      "concept_ids": [
+        "M03-08"
+      ],
+      "display_ids": [
+        "CEH M03-08"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C01",
@@ -543,7 +717,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-01"
+      ],
+      "display_ids": [
+        "CEH M04-01"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C02",
@@ -562,7 +742,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-02"
+      ],
+      "display_ids": [
+        "CEH M04-02"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C03",
@@ -582,7 +768,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-03",
+        "M04-06"
+      ],
+      "display_ids": [
+        "CEH M04-03",
+        "CEH M04-06"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C04",
@@ -601,7 +795,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-04"
+      ],
+      "display_ids": [
+        "CEH M04-04"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C05",
@@ -621,7 +821,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-05",
+        "M04-11"
+      ],
+      "display_ids": [
+        "CEH M04-05",
+        "CEH M04-11"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C06",
@@ -641,7 +849,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-07",
+        "M04-08"
+      ],
+      "display_ids": [
+        "CEH M04-07",
+        "CEH M04-08"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C07",
@@ -660,7 +876,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-09"
+      ],
+      "display_ids": [
+        "CEH M04-09"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C08",
@@ -679,7 +901,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-10"
+      ],
+      "display_ids": [
+        "CEH M04-10"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C09",
@@ -692,11 +920,37 @@
       "reason": "涵蓋官方其他協定的用途、資訊揭露與安全條件。",
       "planned_at": "2026-11-08T13:00:00+08:00",
       "slot": "下午",
-      "legacy_ids": [],
-      "legacy_relation": "new_scope",
+      "legacy_ids": [
+        "M04-13",
+        "M04-14",
+        "M04-15",
+        "M04-16",
+        "M04-17",
+        "M04-18",
+        "M04-19"
+      ],
+      "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-13",
+        "M04-14",
+        "M04-15",
+        "M04-16",
+        "M04-17",
+        "M04-18",
+        "M04-19"
+      ],
+      "display_ids": [
+        "CEH M04-13",
+        "CEH M04-14",
+        "CEH M04-15",
+        "CEH M04-16",
+        "CEH M04-17",
+        "CEH M04-18",
+        "CEH M04-19"
+      ]
     },
     {
       "unit_id": "CEH26-M04-C10",
@@ -715,7 +969,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "review_diagnostic",
       "planned_state": "planned",
-      "source_section": "三/M04"
+      "source_section": "三/M04",
+      "concept_ids": [
+        "M04-12"
+      ],
+      "display_ids": [
+        "CEH M04-12"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C01",
@@ -734,7 +994,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-01"
+      ],
+      "display_ids": [
+        "CEH M05-01"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C02",
@@ -753,7 +1019,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-03"
+      ],
+      "display_ids": [
+        "CEH M05-03"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C03",
@@ -773,7 +1045,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-02",
+        "M05-04"
+      ],
+      "display_ids": [
+        "CEH M05-02",
+        "CEH M05-04"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C04",
@@ -793,7 +1073,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-05",
+        "M05-06"
+      ],
+      "display_ids": [
+        "CEH M05-05",
+        "CEH M05-06"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C05",
@@ -812,7 +1100,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-07"
+      ],
+      "display_ids": [
+        "CEH M05-07"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C06",
@@ -831,7 +1125,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-10"
+      ],
+      "display_ids": [
+        "CEH M05-10"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C07",
@@ -850,7 +1150,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-11"
+      ],
+      "display_ids": [
+        "CEH M05-11"
+      ]
     },
     {
       "unit_id": "CEH26-M05-C08",
@@ -871,7 +1177,17 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M05"
+      "source_section": "三/M05",
+      "concept_ids": [
+        "M05-12",
+        "M05-13",
+        "M05-14"
+      ],
+      "display_ids": [
+        "CEH M05-12",
+        "CEH M05-13",
+        "CEH M05-14"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C01",
@@ -888,7 +1204,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-01"
+      ],
+      "display_ids": [
+        "CEH M20-01"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C02",
@@ -905,7 +1227,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-02"
+      ],
+      "display_ids": [
+        "CEH M20-02"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C03",
@@ -922,7 +1250,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-03"
+      ],
+      "display_ids": [
+        "CEH M20-03"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C04",
@@ -939,7 +1273,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-04"
+      ],
+      "display_ids": [
+        "CEH M20-04"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C05",
@@ -956,7 +1296,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-05"
+      ],
+      "display_ids": [
+        "CEH M20-05"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C06",
@@ -973,7 +1319,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-06"
+      ],
+      "display_ids": [
+        "CEH M20-06"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C07",
@@ -990,7 +1342,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-07"
+      ],
+      "display_ids": [
+        "CEH M20-07"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C08",
@@ -1007,7 +1365,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-08"
+      ],
+      "display_ids": [
+        "CEH M20-08"
+      ]
     },
     {
       "unit_id": "CEH26-M20-C09",
@@ -1024,7 +1388,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M20"
+      "source_section": "三/M20",
+      "concept_ids": [
+        "M20-09"
+      ],
+      "display_ids": [
+        "CEH M20-09"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C01",
@@ -1043,7 +1413,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-02"
+      ],
+      "display_ids": [
+        "CEH M06-02"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C02",
@@ -1063,7 +1439,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-03",
+        "M06-04"
+      ],
+      "display_ids": [
+        "CEH M06-03",
+        "CEH M06-04"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C03",
@@ -1083,7 +1467,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-05",
+        "M06-06"
+      ],
+      "display_ids": [
+        "CEH M06-05",
+        "CEH M06-06"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C04",
@@ -1102,7 +1494,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-07"
+      ],
+      "display_ids": [
+        "CEH M06-07"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C05",
@@ -1121,7 +1519,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-08"
+      ],
+      "display_ids": [
+        "CEH M06-08"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C06",
@@ -1140,7 +1544,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-09"
+      ],
+      "display_ids": [
+        "CEH M06-09"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C07",
@@ -1159,7 +1569,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-10"
+      ],
+      "display_ids": [
+        "CEH M06-10"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C08",
@@ -1179,7 +1595,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-12",
+        "M06-13"
+      ],
+      "display_ids": [
+        "CEH M06-12",
+        "CEH M06-13"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C09",
@@ -1199,7 +1623,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-14",
+        "M06-15"
+      ],
+      "display_ids": [
+        "CEH M06-14",
+        "CEH M06-15"
+      ]
     },
     {
       "unit_id": "CEH26-M06-C10",
@@ -1218,7 +1650,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M06"
+      "source_section": "三/M06",
+      "concept_ids": [
+        "M06-16"
+      ],
+      "display_ids": [
+        "CEH M06-16"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C01",
@@ -1239,7 +1677,17 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-02",
+        "M07-03",
+        "M07-04"
+      ],
+      "display_ids": [
+        "CEH M07-02",
+        "CEH M07-03",
+        "CEH M07-04"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C02",
@@ -1258,7 +1706,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-08"
+      ],
+      "display_ids": [
+        "CEH M07-08"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C03",
@@ -1278,7 +1732,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-05",
+        "M07-06"
+      ],
+      "display_ids": [
+        "CEH M07-05",
+        "CEH M07-06"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C04",
@@ -1297,7 +1759,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-10"
+      ],
+      "display_ids": [
+        "CEH M07-10"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C05",
@@ -1317,7 +1785,15 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-07",
+        "M07-09"
+      ],
+      "display_ids": [
+        "CEH M07-07",
+        "CEH M07-09"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C06",
@@ -1336,7 +1812,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-11"
+      ],
+      "display_ids": [
+        "CEH M07-11"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C07",
@@ -1355,7 +1837,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-12"
+      ],
+      "display_ids": [
+        "CEH M07-12"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C08",
@@ -1374,7 +1862,13 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-13"
+      ],
+      "display_ids": [
+        "CEH M07-13"
+      ]
     },
     {
       "unit_id": "CEH26-M07-C09",
@@ -1395,7 +1889,17 @@
       "legacy_relation": "related_or_combined_scope_not_identity_equivalence",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M07"
+      "source_section": "三/M07",
+      "concept_ids": [
+        "M07-14",
+        "M07-15",
+        "M07-16"
+      ],
+      "display_ids": [
+        "CEH M07-14",
+        "CEH M07-15",
+        "CEH M07-16"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C01",
@@ -1412,7 +1916,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-01"
+      ],
+      "display_ids": [
+        "CEH M08-01"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C02",
@@ -1429,7 +1939,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-02"
+      ],
+      "display_ids": [
+        "CEH M08-02"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C03",
@@ -1446,7 +1962,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-03"
+      ],
+      "display_ids": [
+        "CEH M08-03"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C04",
@@ -1463,7 +1985,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-04"
+      ],
+      "display_ids": [
+        "CEH M08-04"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C05",
@@ -1480,7 +2008,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-05"
+      ],
+      "display_ids": [
+        "CEH M08-05"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C06",
@@ -1497,7 +2031,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-06"
+      ],
+      "display_ids": [
+        "CEH M08-06"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C07",
@@ -1514,7 +2054,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-07"
+      ],
+      "display_ids": [
+        "CEH M08-07"
+      ]
     },
     {
       "unit_id": "CEH26-M08-C08",
@@ -1531,7 +2077,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M08"
+      "source_section": "三/M08",
+      "concept_ids": [
+        "M08-08"
+      ],
+      "display_ids": [
+        "CEH M08-08"
+      ]
     },
     {
       "unit_id": "CEH26-M13-C01",
@@ -1548,7 +2100,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M13"
+      "source_section": "三/M13",
+      "concept_ids": [
+        "M13-01"
+      ],
+      "display_ids": [
+        "CEH M13-01"
+      ]
     },
     {
       "unit_id": "CEH26-M13-C02",
@@ -1565,7 +2123,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M13"
+      "source_section": "三/M13",
+      "concept_ids": [
+        "M13-02"
+      ],
+      "display_ids": [
+        "CEH M13-02"
+      ]
     },
     {
       "unit_id": "CEH26-M13-C03",
@@ -1582,7 +2146,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M13"
+      "source_section": "三/M13",
+      "concept_ids": [
+        "M13-03"
+      ],
+      "display_ids": [
+        "CEH M13-03"
+      ]
     },
     {
       "unit_id": "CEH26-M13-C04",
@@ -1599,7 +2169,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M13"
+      "source_section": "三/M13",
+      "concept_ids": [
+        "M13-04"
+      ],
+      "display_ids": [
+        "CEH M13-04"
+      ]
     },
     {
       "unit_id": "CEH26-M13-C05",
@@ -1616,7 +2192,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M13"
+      "source_section": "三/M13",
+      "concept_ids": [
+        "M13-05"
+      ],
+      "display_ids": [
+        "CEH M13-05"
+      ]
     },
     {
       "unit_id": "CEH26-M13-C06",
@@ -1633,7 +2215,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M13"
+      "source_section": "三/M13",
+      "concept_ids": [
+        "M13-06"
+      ],
+      "display_ids": [
+        "CEH M13-06"
+      ]
     },
     {
       "unit_id": "CEH26-M13-C07",
@@ -1650,7 +2238,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M13"
+      "source_section": "三/M13",
+      "concept_ids": [
+        "M13-07"
+      ],
+      "display_ids": [
+        "CEH M13-07"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C01",
@@ -1667,7 +2261,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-01"
+      ],
+      "display_ids": [
+        "CEH M14-01"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C02",
@@ -1684,7 +2284,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-02"
+      ],
+      "display_ids": [
+        "CEH M14-02"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C03",
@@ -1701,7 +2307,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-03"
+      ],
+      "display_ids": [
+        "CEH M14-03"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C04",
@@ -1718,7 +2330,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-04"
+      ],
+      "display_ids": [
+        "CEH M14-04"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C05",
@@ -1735,7 +2353,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-05"
+      ],
+      "display_ids": [
+        "CEH M14-05"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C06",
@@ -1752,7 +2376,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-06"
+      ],
+      "display_ids": [
+        "CEH M14-06"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C07",
@@ -1769,7 +2399,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-07"
+      ],
+      "display_ids": [
+        "CEH M14-07"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C08",
@@ -1786,7 +2422,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-08"
+      ],
+      "display_ids": [
+        "CEH M14-08"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C09",
@@ -1803,7 +2445,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-09"
+      ],
+      "display_ids": [
+        "CEH M14-09"
+      ]
     },
     {
       "unit_id": "CEH26-M14-C10",
@@ -1820,7 +2468,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M14"
+      "source_section": "三/M14",
+      "concept_ids": [
+        "M14-10"
+      ],
+      "display_ids": [
+        "CEH M14-10"
+      ]
     },
     {
       "unit_id": "CEH26-M11-C01",
@@ -1837,7 +2491,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M11"
+      "source_section": "三/M11",
+      "concept_ids": [
+        "M11-01"
+      ],
+      "display_ids": [
+        "CEH M11-01"
+      ]
     },
     {
       "unit_id": "CEH26-M11-C02",
@@ -1854,7 +2514,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M11"
+      "source_section": "三/M11",
+      "concept_ids": [
+        "M11-02"
+      ],
+      "display_ids": [
+        "CEH M11-02"
+      ]
     },
     {
       "unit_id": "CEH26-M11-C03",
@@ -1871,7 +2537,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M11"
+      "source_section": "三/M11",
+      "concept_ids": [
+        "M11-03"
+      ],
+      "display_ids": [
+        "CEH M11-03"
+      ]
     },
     {
       "unit_id": "CEH26-M11-C04",
@@ -1888,7 +2560,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M11"
+      "source_section": "三/M11",
+      "concept_ids": [
+        "M11-04"
+      ],
+      "display_ids": [
+        "CEH M11-04"
+      ]
     },
     {
       "unit_id": "CEH26-M11-C05",
@@ -1905,7 +2583,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M11"
+      "source_section": "三/M11",
+      "concept_ids": [
+        "M11-05"
+      ],
+      "display_ids": [
+        "CEH M11-05"
+      ]
     },
     {
       "unit_id": "CEH26-M11-C06",
@@ -1922,7 +2606,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M11"
+      "source_section": "三/M11",
+      "concept_ids": [
+        "M11-06"
+      ],
+      "display_ids": [
+        "CEH M11-06"
+      ]
     },
     {
       "unit_id": "CEH26-M11-C07",
@@ -1939,7 +2629,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M11"
+      "source_section": "三/M11",
+      "concept_ids": [
+        "M11-07"
+      ],
+      "display_ids": [
+        "CEH M11-07"
+      ]
     },
     {
       "unit_id": "CEH26-M15-C01",
@@ -1956,7 +2652,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M15"
+      "source_section": "三/M15",
+      "concept_ids": [
+        "M15-01"
+      ],
+      "display_ids": [
+        "CEH M15-01"
+      ]
     },
     {
       "unit_id": "CEH26-M15-C02",
@@ -1973,7 +2675,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M15"
+      "source_section": "三/M15",
+      "concept_ids": [
+        "M15-02"
+      ],
+      "display_ids": [
+        "CEH M15-02"
+      ]
     },
     {
       "unit_id": "CEH26-M15-C03",
@@ -1990,7 +2698,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M15"
+      "source_section": "三/M15",
+      "concept_ids": [
+        "M15-03"
+      ],
+      "display_ids": [
+        "CEH M15-03"
+      ]
     },
     {
       "unit_id": "CEH26-M15-C04",
@@ -2007,7 +2721,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M15"
+      "source_section": "三/M15",
+      "concept_ids": [
+        "M15-04"
+      ],
+      "display_ids": [
+        "CEH M15-04"
+      ]
     },
     {
       "unit_id": "CEH26-M15-C05",
@@ -2024,7 +2744,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M15"
+      "source_section": "三/M15",
+      "concept_ids": [
+        "M15-05"
+      ],
+      "display_ids": [
+        "CEH M15-05"
+      ]
     },
     {
       "unit_id": "CEH26-M15-C06",
@@ -2041,7 +2767,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M15"
+      "source_section": "三/M15",
+      "concept_ids": [
+        "M15-06"
+      ],
+      "display_ids": [
+        "CEH M15-06"
+      ]
     },
     {
       "unit_id": "CEH26-M15-C07",
@@ -2058,7 +2790,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M15"
+      "source_section": "三/M15",
+      "concept_ids": [
+        "M15-07"
+      ],
+      "display_ids": [
+        "CEH M15-07"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C01",
@@ -2075,7 +2813,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-01"
+      ],
+      "display_ids": [
+        "CEH M12-01"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C02",
@@ -2092,7 +2836,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-02"
+      ],
+      "display_ids": [
+        "CEH M12-02"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C03",
@@ -2109,7 +2859,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-03"
+      ],
+      "display_ids": [
+        "CEH M12-03"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C04",
@@ -2126,7 +2882,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-04"
+      ],
+      "display_ids": [
+        "CEH M12-04"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C05",
@@ -2143,7 +2905,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-05"
+      ],
+      "display_ids": [
+        "CEH M12-05"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C06",
@@ -2160,7 +2928,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-06"
+      ],
+      "display_ids": [
+        "CEH M12-06"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C07",
@@ -2177,7 +2951,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-07"
+      ],
+      "display_ids": [
+        "CEH M12-07"
+      ]
     },
     {
       "unit_id": "CEH26-M12-C08",
@@ -2194,7 +2974,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M12"
+      "source_section": "三/M12",
+      "concept_ids": [
+        "M12-08"
+      ],
+      "display_ids": [
+        "CEH M12-08"
+      ]
     },
     {
       "unit_id": "CEH26-M10-C01",
@@ -2211,7 +2997,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M10"
+      "source_section": "三/M10",
+      "concept_ids": [
+        "M10-01"
+      ],
+      "display_ids": [
+        "CEH M10-01"
+      ]
     },
     {
       "unit_id": "CEH26-M10-C02",
@@ -2228,7 +3020,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M10"
+      "source_section": "三/M10",
+      "concept_ids": [
+        "M10-02"
+      ],
+      "display_ids": [
+        "CEH M10-02"
+      ]
     },
     {
       "unit_id": "CEH26-M10-C03",
@@ -2245,7 +3043,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M10"
+      "source_section": "三/M10",
+      "concept_ids": [
+        "M10-03"
+      ],
+      "display_ids": [
+        "CEH M10-03"
+      ]
     },
     {
       "unit_id": "CEH26-M10-C04",
@@ -2262,7 +3066,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M10"
+      "source_section": "三/M10",
+      "concept_ids": [
+        "M10-04"
+      ],
+      "display_ids": [
+        "CEH M10-04"
+      ]
     },
     {
       "unit_id": "CEH26-M10-C05",
@@ -2279,7 +3089,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M10"
+      "source_section": "三/M10",
+      "concept_ids": [
+        "M10-05"
+      ],
+      "display_ids": [
+        "CEH M10-05"
+      ]
     },
     {
       "unit_id": "CEH26-M10-C06",
@@ -2296,7 +3112,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M10"
+      "source_section": "三/M10",
+      "concept_ids": [
+        "M10-06"
+      ],
+      "display_ids": [
+        "CEH M10-06"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C01",
@@ -2313,7 +3135,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-01"
+      ],
+      "display_ids": [
+        "CEH M19-01"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C02",
@@ -2330,7 +3158,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-02"
+      ],
+      "display_ids": [
+        "CEH M19-02"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C03",
@@ -2347,7 +3181,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-03"
+      ],
+      "display_ids": [
+        "CEH M19-03"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C04",
@@ -2364,7 +3204,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-04"
+      ],
+      "display_ids": [
+        "CEH M19-04"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C05",
@@ -2381,7 +3227,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-05"
+      ],
+      "display_ids": [
+        "CEH M19-05"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C06",
@@ -2398,7 +3250,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-06"
+      ],
+      "display_ids": [
+        "CEH M19-06"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C07",
@@ -2415,7 +3273,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-07"
+      ],
+      "display_ids": [
+        "CEH M19-07"
+      ]
     },
     {
       "unit_id": "CEH26-M19-C08",
@@ -2432,7 +3296,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M19"
+      "source_section": "三/M19",
+      "concept_ids": [
+        "M19-08"
+      ],
+      "display_ids": [
+        "CEH M19-08"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C01",
@@ -2449,7 +3319,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-01"
+      ],
+      "display_ids": [
+        "CEH M16-01"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C02",
@@ -2466,7 +3342,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-02"
+      ],
+      "display_ids": [
+        "CEH M16-02"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C03",
@@ -2483,7 +3365,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-03"
+      ],
+      "display_ids": [
+        "CEH M16-03"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C04",
@@ -2500,7 +3388,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-04"
+      ],
+      "display_ids": [
+        "CEH M16-04"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C05",
@@ -2517,7 +3411,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-05"
+      ],
+      "display_ids": [
+        "CEH M16-05"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C06",
@@ -2534,7 +3434,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-06"
+      ],
+      "display_ids": [
+        "CEH M16-06"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C07",
@@ -2551,7 +3457,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-07"
+      ],
+      "display_ids": [
+        "CEH M16-07"
+      ]
     },
     {
       "unit_id": "CEH26-M16-C08",
@@ -2568,7 +3480,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M16"
+      "source_section": "三/M16",
+      "concept_ids": [
+        "M16-08"
+      ],
+      "display_ids": [
+        "CEH M16-08"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C01",
@@ -2585,7 +3503,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-01"
+      ],
+      "display_ids": [
+        "CEH M17-01"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C02",
@@ -2602,7 +3526,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-02"
+      ],
+      "display_ids": [
+        "CEH M17-02"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C03",
@@ -2619,7 +3549,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-03"
+      ],
+      "display_ids": [
+        "CEH M17-03"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C04",
@@ -2636,7 +3572,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-04"
+      ],
+      "display_ids": [
+        "CEH M17-04"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C05",
@@ -2653,7 +3595,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-05"
+      ],
+      "display_ids": [
+        "CEH M17-05"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C06",
@@ -2670,7 +3618,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-06"
+      ],
+      "display_ids": [
+        "CEH M17-06"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C07",
@@ -2687,7 +3641,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-07"
+      ],
+      "display_ids": [
+        "CEH M17-07"
+      ]
     },
     {
       "unit_id": "CEH26-M17-C08",
@@ -2704,7 +3664,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M17"
+      "source_section": "三/M17",
+      "concept_ids": [
+        "M17-08"
+      ],
+      "display_ids": [
+        "CEH M17-08"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C01",
@@ -2721,7 +3687,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-01"
+      ],
+      "display_ids": [
+        "CEH M18-01"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C02",
@@ -2738,7 +3710,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-02"
+      ],
+      "display_ids": [
+        "CEH M18-02"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C03",
@@ -2755,7 +3733,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-03"
+      ],
+      "display_ids": [
+        "CEH M18-03"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C04",
@@ -2772,7 +3756,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-04"
+      ],
+      "display_ids": [
+        "CEH M18-04"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C05",
@@ -2789,7 +3779,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-05"
+      ],
+      "display_ids": [
+        "CEH M18-05"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C06",
@@ -2806,7 +3802,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-06"
+      ],
+      "display_ids": [
+        "CEH M18-06"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C07",
@@ -2823,7 +3825,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-07"
+      ],
+      "display_ids": [
+        "CEH M18-07"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C08",
@@ -2840,7 +3848,13 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-08"
+      ],
+      "display_ids": [
+        "CEH M18-08"
+      ]
     },
     {
       "unit_id": "CEH26-M18-C09",
@@ -2857,7 +3871,14 @@
       "legacy_relation": "new_scope",
       "delivery_mode": "new_teaching",
       "planned_state": "planned",
-      "source_section": "三/M18"
+      "source_section": "三/M18",
+      "concept_ids": [
+        "M18-09"
+      ],
+      "display_ids": [
+        "CEH M18-09"
+      ]
     }
-  ]
+  ],
+  "concept_index": "core-concept-index-2026-10-27.md"
 }

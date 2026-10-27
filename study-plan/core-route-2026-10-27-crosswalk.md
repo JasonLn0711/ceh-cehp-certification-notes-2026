@@ -1,3 +1,5 @@
+[完整可讀概念索引](core-concept-index-2026-10-27.md)
+
 # 新單元與既有教材 crosswalk
 
 [路線](core-route-2026-10-27.md) · [補充清單](core-route-2026-10-27-supplements.md)
@@ -43,7 +45,7 @@
 | CEH26-M04-C06 | Unix/Linux Users / NFS Enumeration | M04-07, M04-08 | 複習／診斷，缺口另補 |
 | CEH26-M04-C07 | SNMP Enumeration | M04-09 | 複習／診斷，缺口另補 |
 | CEH26-M04-C08 | LDAP / Active Directory Enumeration | M04-10 | 複習／診斷，缺口另補 |
-| CEH26-M04-C09 | NTP、IPsec、VoIP、IPv6、BGP 等其他列舉 | 舊 7 選讀範圍；無已發布穩定概念 ID | 新教學；不沿用未驗證理解 |
+| CEH26-M04-C09 | NTP、IPsec、VoIP、IPv6、BGP 等其他列舉 | M04-13、M04-14、M04-15、M04-16、M04-17、M04-18、M04-19（既有選讀編號，未交付） | 新教學；不沿用未驗證理解 |
 | CEH26-M04-C10 | Enumeration Countermeasures | M04-12 | 複習／診斷，缺口另補 |
 | CEH26-M05-C01 | Vulnerability Assessment vs. Penetration Testing | M05-01 | 新教學；不沿用未驗證理解 |
 | CEH26-M05-C02 | Asset Inventory & Assessment Scope | M05-03 | 新教學；不沿用未驗證理解 |
