@@ -17,6 +17,8 @@ Four supplied Markdown files are preserved with their image and a byte-level rec
 
 ## How to use the notes
 
+[現行原題導向六週 30 堂](../../study-plan/original-question-course-2026-12-09/README.md)將本批來源逐題連到章節和主讀課次，並指定每天的主軸原題。
+
 Choose the currently needed concept in the module table, read its distinctions, then follow an item link for the scenario-specific explanation and original source. [Quality audit](quality-audit.md) identifies malformed content and disputed answers; [comparisons and protocol reference](comparisons.md) collects the recurring traps. [Primary checks](references.md) support selected corrections. The [connection map](connections.md) explains where these notes fit in the existing system.
 
 All question notes show supplied answers. Opening them exposes those keys. A future practice attempt should keep exposure/assistance explicit in the existing attempt workflow. The authored [600-item bank and Mock A/B](../../assessments/practice-bank/README.md) retain their own IDs, keys and versions.

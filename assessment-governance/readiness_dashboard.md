@@ -1,3 +1,5 @@
+> **2026-12-09 現行教學規劃**　[原題導向六週 30 堂](../study-plan/original-question-course-2026-12-09/README.md)。記錄教學課序。本人作答、模考與 CEHP 實作仍按各自證據驗收。
+
 # Readiness Dashboard
 
 > **Current CEH reading rule — October 22:** [One concept per reading task](../study-plan/concept-reading-2026-10-22.md) governs reading scope and completion: explanation, one example and one small check; resume the same topic when time ends. The 600-item/November 29 target awaits reassessment. Blog and practical work are separately chosen activities. Existing scores and formal practice rules remain intact; older requirements below are historical where they conflict.

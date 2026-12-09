@@ -1,4 +1,4 @@
-> **2026-10-27 現行路線：** [20 章 161 單元新順序](study-plan/core-route-2026-10-27.md)已取代舊自動選題順序；既有 ID／教材／Q&A 全部保留。早午晚按新單元，已交付映射項採複習／診斷。下方舊順序為歷史，不再用來選下一篇。
+> **2026-12-09 現行教學規劃**　[原題導向六週 30 堂](study-plan/original-question-course-2026-12-09/README.md)。每週五天、每天一堂。先讀指定原題，再補解題所需概念。[Block 診斷與學習工具](study-plan/block-learning-2026-12-08.md)支援補強與複習。
 
 # CEH / CEHP Certification Notes 2026
 
@@ -84,10 +84,11 @@ learner completion keep separate evidence gates.
 
 ## How To Use This Repo
 
-1. Open the [current one-concept reading rule](study-plan/concept-reading-2026-10-22.md) and [M04 reading record](notes/m04-enumeration/reading-route.md#learning-record). Confirm available time and resume the saved topic; the new route begins with Enumeration Concepts.
-2. Read one whole core topic in Taiwan Traditional Chinese with English terms, see one example and answer one small check. Save the exact resume point if time ends. Ten questions, three retests and a Blog are not reading gates.
-3. Record actual understanding separately from [formal question-bank practice](assessments/practice-bank/README.md), practical acceptance and official readiness. The 600-item/November 29 target awaits reassessment; all historical scores remain intact.
-4. Mirror only status, capacity and locators into Planning. Shared CEH/CEHP self-study stays within 240 minutes weekly and 25 minutes on course days. Practical work and publishing require their separately chosen scope.
+1. 開啟[原題導向六週 30 堂教學計畫](study-plan/original-question-course-2026-12-09/README.md)，從 L01 或上次的續讀位置開始。
+2. 先做本堂指定原題，再學所需的先備與核心微單元。回原題解釋判準，完成換情境檢核後記錄實際回答。
+3. 用 [Block 診斷與學習工具](study-plan/block-learning-2026-12-08.md)安排複習與補強。[正式題庫](assessments/practice-bank/README.md)、CEHP 實作及應考驗收各保留自己的證據。
+4. CEH 與 CEHP 共用每週 240 分鐘，正式課程日自學最多 25 分鐘。Planning 僅接收位置、狀態與容量。
+
 
 ## Repo Map
 
