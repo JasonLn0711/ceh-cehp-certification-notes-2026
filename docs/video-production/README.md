@@ -6,6 +6,15 @@ New delivery: [74:55.733 master MP4](/home/jnlngx10/Videos/CEH_M10_efficiency_v1
 
 # CEH video production
 
+<a id="daily-ceh-video"></a>
+## 2026-12-17｜每日 CEH 簡報與教學影片
+
+[原始需求與首次製作核對方式](../../source/2026-12-17-ceh-daily-video/source.md)記錄了每堂保留簡報並增加同課影片的決定。預計透過 Codex 提示詞使用 `gpt-6.3 astra`，待確認可用性並試製。
+
+製作時以[每日課次](../../study-plan/original-question-course-2026-12-09/README.md#daily-media)對應 Kairos Presentations 的簡報版本。首次試製建議在同一筆紀錄列出課次、題序、簡報版本、實際提示詞與模型、影片位置及播放核對結果。沿用課程的題源使用範圍，公開紀錄只列題號與出處。
+
+## Module releases
+
 The preserved completed release follows CEH English [production standard v1.1](PRODUCTION_STANDARD_v1.1.md) preserves the approved M04 v3 editorial design and applies exactly one 1.4× transformation to baseline spoken audio, with eight exact one-second PCM quiz holds. The full M10 editorial remaster uses engine 0.4.0; see the [current audit](CURRENT_SYSTEM_AUDIT.md), [operator guide](../../tools/ceh_video/README.md), and [execution and rollback instructions](MIGRATION_AND_ROLLBACK.md). Its complete MP4 now passes full decode and audio-continuity checks; editable ZIP verification passed.
 
 The [initial series standard v1.0](PRODUCTION_STANDARD_v1.0.md), including spoken-only 1.5× processing, remains the contract for the historical releases listed below. Mandarin retains its separate profile.
