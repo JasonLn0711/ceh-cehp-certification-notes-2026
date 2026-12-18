@@ -443,3 +443,11 @@
 
 - **延伸微單元**　[M20-R01](../block-learning/01-Blocks/M20.md#m20-r01)、[M20-R05](../block-learning/01-Blocks/M20.md#m20-r05)、[M20-R06](../block-learning/01-Blocks/M20.md#m20-r06)、[M20-R07](../block-learning/01-Blocks/M20.md#m20-r07)
 - **主讀題位（50）**　EC-Q024、EC-Q032、EC-Q053、EC-Q063、EC-Q070、EC-Q082、EC-Q084、EC-Q088、EC-Q131、EC-Q179、EC-Q185、EC-Q196、EC-Q199、EC-Q218、EC-Q222、EC-Q249、EC-Q262、EC-Q284、EC-Q289、EC-Q292、EC-Q314、EC-Q329、EC-Q349、EC-Q379、EC-Q386、EC-Q393、EC-Q475、EC-Q493、EC-Q495、EC-Q538、P1-Q026、P1-Q028、P1-Q035、P1-Q085、P1-Q114、P1-Q116、P1-Q124、P2-Q021、P2-Q034、P2-Q038、P2-Q043、P2-Q061、P2-Q065、P2-Q111、P3-Q002、P3-Q056、P3-Q071、P3-Q074、P3-Q115、P3-Q121。
+
+<a id="blueprint-transition"></a>
+
+## CEH 知識考試版本｜2026-12-18 核對
+
+EC-Council 12/17 的考試版本通知列出三個日期。2027/02/01 新版 Blueprint v6 開放應試，現行 v5 可考到 2027/11/01，2027/11/02 起只提供 v6。預約前請查[認證網站](https://www.cert.eccouncil.org/)，核對所選版本、考日和考券效期。
+
+課程的 v13 與考試藍圖的版本各自編號。這項通知適用於 CEH 知識考試，現有課序照常，CEHP 實作另依其考試規定。
