@@ -17,6 +17,16 @@ New delivery: [74:55.733 master MP4](/home/jnlngx10/Videos/CEH_M10_efficiency_v1
 
 影片採用 Praxis Motion Studio 與 HyperFrames。[12/17 構想](#daily-ceh-video)提到的模型仍屬提案。播放與製作紀錄各自留證，實際閱讀、答題與理解仍以學習者回報為準。[Planning 當日紀錄](https://github.com/JasonLn0711/planning-everything-track/blob/main/weeks/2026-W52/days/2026-12-26.md#ceh-video-1226) · [CEH 專案](https://github.com/JasonLn0711/planning-everything-track/blob/main/data/projects/2026-07-ceh-cehp-certification-training.md#ceh-video-1226)
 
+<a id="ceh-video-lookup"></a>
+### 從講義題號找到影片、字幕與解答
+
+先[核對觀看包版本](https://github.com/JasonLn0711/praxis-motion-system/blob/main/docs/ceh-v13-l01-l15-2026-12-26.md#release-checks)，完整解壓後開啟 `CEH-v13-English-Series-v2/index.html`。遇到陌生名詞，可從 `terms.html` 找白話解釋與例子。各課頁面可切換英文和繁中字幕，另用播放器開啟 MP4 時，可載入同一課的 `.en.srt` 或 `.zh-Hant.srt`。
+
+在 `case-index.csv` 用課次（`Lesson`）和來源題號（`Reference`）找題，再核對講義題位（`Handout position`）與題目版本（`Wording`）。例如 L03 的 EC-Q090 是影片案例 1，保留選項並改寫題幹。從[例子 01:23](https://www.youtube.com/watch?v=cDBFaca5sSw&t=83s)開始，看到[題目 02:52](https://www.youtube.com/watch?v=cDBFaca5sSw&t=172s)先說出理由，再看[逐項解答 03:23](https://www.youtube.com/watch?v=cDBFaca5sSw&t=203s)。
+
+- `Film case` 空白的 41 個題位只在講義，請回該課講義查閱。
+- `Handout position` 空白的 18 個案例是延伸練習。複習時依[每日教材](../../study-plan/original-question-course-2026-12-09/README.md#daily-media)核對課序，時數沿用 [W52 的安排](https://github.com/JasonLn0711/planning-everything-track/blob/main/weeks/2026-W52/weekly-plan.md#ceh-video-1226)。
+
 <a id="daily-ceh-video"></a>
 ## 2026-12-17｜每日 CEH 簡報與教學影片
 
