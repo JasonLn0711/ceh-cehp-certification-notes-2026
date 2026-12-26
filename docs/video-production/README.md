@@ -6,10 +6,21 @@ New delivery: [74:55.733 master MP4](/home/jnlngx10/Videos/CEH_M10_efficiency_v1
 
 # CEH video production
 
+<a id="ceh-video-1226"></a>
+## 2026-12-26｜CEH v13 L01–L15 零基礎英文教學
+
+[Praxis 公開播放清單](https://www.youtube.com/playlist?list=PLXw4im8HdWjk)與[Praxis Motion 製片紀錄](https://github.com/JasonLn0711/praxis-motion-system/blob/main/docs/ceh-v13-l01-l15-2026-12-26.md)對應 12/07 至 12/25 的 15 份 ZIP。請依[每日教材](../../study-plan/original-question-course-2026-12-09/README.md#daily-media)的課次、來源題號和題目版本接續。這批共 185 個案例，包含講義複習題、改寫題和延伸練習。L01、L02 各選 13 題，另有 31、10 個題位留在講義。影片序號與六週 300 題課序須分開核對。
+
+依[從零開始的教學規範](https://github.com/JasonLn0711/praxis-motion-system/blob/main/workflows/technical-explainer.md#從零開始的教學影片)，第一次用到術語時，先用日常英文說明它解決的問題、運作方式與例子。說清楚選擇的判準再出題，留時間讓學生說出理由。解答時每個選項都保留字母和本題全文，逐一說明線索與適用條件。照[驗收表](https://github.com/JasonLn0711/praxis-motion-system/blob/main/docs/quality-gates.md#教學影片驗收)分別核對成片、聲音、字幕與初學者回饋。
+
+英文旁白沿用 12/24 L08–L10 原版的沉穩女聲，依旁白時間計算，每分鐘約 147–148 個英文單字。指定前已公開的 L01、L02 沿用較早配音，離線教材各增 13 段白話說明。L03–L15 採指定聲音，片中加入 169 段術語解說。L06 第五題在 16:48–18:13 靜讀四個選項的理由。各課離線頁面先用生活情境說明先備知識，另附可展開的縮寫和專名表。這套語速用於每日英文影片，下方 M 系列保留歷史製作設定。
+
+影片採用 Praxis Motion Studio 與 HyperFrames。[12/17 構想](#daily-ceh-video)提到的模型仍屬提案。播放與製作紀錄各自留證，實際閱讀、答題與理解仍以學習者回報為準。[Planning 當日紀錄](https://github.com/JasonLn0711/planning-everything-track/blob/main/weeks/2026-W52/days/2026-12-26.md#ceh-video-1226) · [CEH 專案](https://github.com/JasonLn0711/planning-everything-track/blob/main/data/projects/2026-07-ceh-cehp-certification-training.md#ceh-video-1226)
+
 <a id="daily-ceh-video"></a>
 ## 2026-12-17｜每日 CEH 簡報與教學影片
 
-[原始需求與首次製作核對方式](../../source/2026-12-17-ceh-daily-video/source.md)記錄了每堂保留簡報並增加同課影片的決定。預計透過 Codex 提示詞使用 `gpt-6.3 astra`，待確認可用性並試製。
+[原始需求與首次製作核對方式](../../source/2026-12-17-ceh-daily-video/source.md)記錄了每堂保留簡報並增加同課影片的決定。當時提出透過 Codex 提示詞使用 `gpt-6.3 astra`，實際製作方式見 [12/26 交付紀錄](#ceh-video-1226)。
 
 製作時以[每日課次](../../study-plan/original-question-course-2026-12-09/README.md#daily-media)對應 Kairos Presentations 的簡報版本。首次試製建議在同一筆紀錄列出課次、題序、簡報版本、實際提示詞與模型、影片位置及播放核對結果。沿用課程的題源使用範圍，公開紀錄只列題號與出處。
 

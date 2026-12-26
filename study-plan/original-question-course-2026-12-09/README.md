@@ -5,7 +5,7 @@
 <a id="daily-media"></a>
 ## 每日教材（2026-12-17）
 
-每堂保留簡報，另製作同課的[教學影片](../../docs/video-production/README.md#daily-ceh-video)。兩種教材共用課次與題序，方便從上次停留的題目續讀。影片製作方式待試驗，觀看時間計入原有自學時數。
+每堂保留簡報，另製作同課的[教學影片](../../docs/video-production/README.md#daily-ceh-video)。兩種教材共用課次與題序，方便從上次停留的題目續讀。[12/26 英文影片與教材對照](../../docs/video-production/README.md#ceh-video-1226)依當次提供的 ZIP 收錄題目與練習，續讀時請核對題號。觀看時間計入原有自學時數。
 
 ## 如何上課
 
