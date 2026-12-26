@@ -27,6 +27,21 @@ New delivery: [74:55.733 master MP4](/home/jnlngx10/Videos/CEH_M10_efficiency_v1
 - `Film case` 空白的 41 個題位只在講義，請回該課講義查閱。
 - `Handout position` 空白的 18 個案例是延伸練習。複習時依[每日教材](../../study-plan/original-question-course-2026-12-09/README.md#daily-media)核對課序，時數沿用 [W52 的安排](https://github.com/JasonLn0711/planning-everything-track/blob/main/weeks/2026-W52/weekly-plan.md#ceh-video-1226)。
 
+<a id="ceh-reading-1227"></a>
+### 2026-12-27｜試看前先核對題目版本
+
+[Praxis 製片紀錄](https://github.com/JasonLn0711/praxis-motion-system/blob/main/docs/ceh-v13-l01-l15-2026-12-26.md#作品與下一次試看)選出七個片段，同時需要檢查選項閱讀時間與術語銜接。建議先比較 [L11 第 1 題的教學](https://youtu.be/3y0c0iV_Qu4?t=85s)和[倒數](https://youtu.be/3y0c0iV_Qu4?t=217s)。試剪與初學者試看都還待決定。
+
+以下依[題號查找方式](#ceh-video-lookup)核對 12/26 的版本。課內序號取自影片，來源代號用來定位講義。複習或回報錯題時請一併記錄版本。
+
+| 與講義的關係 | 片中課次與題序（來源代號） |
+| --- | --- |
+| 題幹與選項相同 | L02 第 1 題（EC-Q285）、L06 第 6 題（EC-Q413）、L11 第 1 題（EC-Q207） |
+| 調整題幹，保留選項與標答 | L04 第 6 題（EC-Q540）、L06 第 1 題（EC-Q513）、L13 第 1 題（EC-Q137） |
+| 另擬情境與選項 | L14 第 6 題（EC-Q195） |
+
+試看時，先讓學生用自己的話說出陌生名詞的用途，再記錄能否讀完四項、是否暫停、選擇與理由。揭答後換一個條件，再問哪個線索會改變判斷。第一次作答、同題重看、換情境再答分開記錄。這七題供檢查影片設計，課程進度仍依實際作答計算。[12/27 日誌](https://github.com/JasonLn0711/planning-everything-track/blob/main/weeks/2026-W52/days/2026-12-27.md#ceh-video-git-1227) · [W52 容量](https://github.com/JasonLn0711/planning-everything-track/blob/main/weeks/2026-W52/weekly-plan.md#ceh-video-1226)
+
 <a id="daily-ceh-video"></a>
 ## 2026-12-17｜每日 CEH 簡報與教學影片
 
