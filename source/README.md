@@ -1,5 +1,7 @@
 # Source Archive
 
+> **2026-12-27**　[CEHv13 筆試登記與恆逸確認信](2026-12-27-ceh-exam-registration/README.md)｜116ECTS3，2027-01-27（三）13:00–17:00。待服務人員確認考位與報到資訊。
+
 > **Current course update — September 18:** [Verified dates, payment, rights and source corrections](2026-09-18-ucom-class-payment-update/notes.md). CEH 2053 meets 9/20, 10/4, 10/18, 10/25 and 11/1; CEHP 26416 remains 11/19–20. Self-study follows the active exam-only plan through 11/1; older preparation dates and payment-pending gates below are historical. No learner score is changed.
 
 This folder stores privacy-controlled source copies for CEH / CEHP preparation.
