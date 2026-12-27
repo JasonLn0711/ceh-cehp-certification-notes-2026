@@ -2,6 +2,16 @@
 
 Jason 回報「我剛剛已經報名 CEH 考試」。以下保留他提供的送出頁全文。信件留在本人指定的 Gmail，這裡只摘錄報考欄位，省略個人資料、考券和私人信件連結。
 
+<a id="uuu-exam"></a>
+
+## CEH／CEHP 報名入口
+
+2026-12-27，Jason 補充原文：
+
+> 我們報名 CEH and CEHP 考試的網站是： `https://www.uuu.com.tw/Forms/Exam/SelectClass/51`
+
+[恆逸考試選班頁](https://www.uuu.com.tw/Forms/Exam/SelectClass/51)供日後查找。11/10 通知中的舊連結保留於下方。12/27 確認信只涵蓋 CEHv13 筆試。CEHP 實作考另依[方案說明](../2026-09-18-ucom-class-payment-update/notes.md)核對 ASPEN 啟用與預約步驟，尚未確認能否在此頁完成預約。
+
 ## 恆逸送出頁原文
 
 ```text
