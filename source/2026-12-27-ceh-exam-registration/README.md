@@ -70,4 +70,4 @@ Jason 回報「我剛剛已經報名 CEH 考試」。以下保留他提供的送
 - 11/10 恆逸 2053 班通知載明[線上登記](https://www.uuu.com.tw/Forms/ClassPicker/SelectRedhatExams)後約一個工作天由服務人員以 Email 聯繫。12/28 查收，若仍未收到，12/29 以班號、科目和日期詢問。台北考試申請分機 188，重聽分機 112。先確認考區，再確認地點、報到、證件、考券與異動規則。
 - 12/17「Important Update: CEH Exam Version Change」載明新版藍圖 v6 於 2027-02-01 開放，v5 可考至 2027-11-01。1/27 早於切換日，沿用 v5 準備。CEHv13 是報考科目標示。
 - [課程及首考權益](../2026-09-18-ucom-class-payment-update/notes.md) · [原題課序](../../study-plan/original-question-course-2026-12-09/README.md) · [獨立模考與作答紀錄](../../assessments/practice-bank/README.md)。以本人未見題首答、信心、訂正及重測判讀準備度，教學影片與報名均不計分。
-- 本機回查 [Planning 認證專案](../../../planning-everything-track/data/projects/2026-07-ceh-cehp-certification-training.md#ceh-0127) 與 [考試日](../../../planning-everything-track/weeks/2027-W04/days/2027-01-27.md#ceh-0127)。
+- [Planning 認證專案](https://github.com/JasonLn0711/planning-everything-track/blob/main/data/projects/2026-07-ceh-cehp-certification-training.md#ceh-0127) 與 [考試日](https://github.com/JasonLn0711/planning-everything-track/blob/main/weeks/2027-W04/days/2027-01-27.md#ceh-0127)。
