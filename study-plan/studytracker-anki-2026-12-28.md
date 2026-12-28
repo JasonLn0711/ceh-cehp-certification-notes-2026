@@ -1,45 +1,91 @@
-# CEH 筆試準備｜StudyTracker 與 Anki 本機協作與考前統整
+# CEH 筆試｜30 堂首讀與三次間隔複習
 
-2026-12-28 採用前三週課序及第四週回頭統整 L01–L10，之後再綜合複習。已實作本機任務匯入及單向統計。個人讀到哪裡、其他書目、可用時段與休息日仍待本人回報。以下每日分鐘及分組是可調整的安排。
+<a id="ceh-0127"></a>
 
-## Ubuntu 操作
+**2026/12/28 起從 L16 首讀。** 每堂首次完整讀完才算首讀，當天是 D0。L01–L15 先前收到的教材、影片和零散閱讀都保留，這次全部安排首讀。預計 2027/1/17 讀完最後一堂，1/18–1/26 只做已排的複習，1/27 保留給[實體筆試](../source/2026-12-27-ceh-exam-registration/README.md#exam-confirmed)。
 
-1. 在應用程式選單開啟 **StudyTracker CEH**，或服務運作時連到 [本機 StudyTracker](http://127.0.0.1:8765/)。首次登入使用私人檔案 `~/.local/share/ceh-study/first-login.txt` 兩行帳密，變更密碼後舊檔失效。介面可切換 EN。開 Today，找到當天課次，按 Start 進入計時。若上次中斷，先看續讀點。
-2. 先閉卷說明一個判準。有獨立未見題時先交答案與理由，之後才翻卡。開啟 **Anki CEH**，進 CEH 牌組按 Study Now。請使用專用捷徑，普通 Anki 入口使用另一個資料目錄。先回答再翻面，依後文評分。新卡按日釋出，漏開數日會補入已排的卡，仍依時間決定讀多少。
-3. 回 Today 核對統計，儲存計時與下一題。做完該段才勾完成。若統計顯示無資料，確認開的是專用 Anki，等候兩次更新週期，仍無資料就看牌組本身。時間與進度可以繼續記錄。
+[認證專案與每日筆記](../../planning-everything-track/data/projects/2026-07-ceh-cehp-certification-training.md#ceh-0127)管理日期、容量和實際續點。[30 堂原題課程](original-question-course-2026-12-09/README.md)保留題序和章節。請按課號開啟每日教材，檔名日期是交付日期。本機 Downloads 的兩個「每日教材總包」分別收錄 L01–L15、L16–L30。各堂先開 `00-` 開頭的說明，再依題序閱讀。
 
-## 目前實作與邊界
+## 今天怎麼讀
 
-- [任務檔](../tools/ceh_study/tasks.json)依課序建立 15 項研讀、10 項統整與 2 項綜合複習。[本機服務](../tools/ceh_study/tracker.py)透過 [StudyTracker 固定版本](https://github.com/Saxermi/study_tracker/tree/32738b37cbea1628a15d3912710939464754b299)的匯入器依批次及外部 ID 去重。服務只聽本機，資料放在 `~/.local/share/ceh-study/tracker`。重開保留人工調整。日期是建議研讀日，未填虛構時數。
-- [初始化](../tools/ceh_study/setup_local.py)使用 uv tool 的 aqt 26.11 與獨立 CEH 設定檔，開啟 FSRS，保持率 90%。[Anki 外掛](../tools/ceh_study/addon.py)只在這份收藏載入，依台灣日期及課次標籤釋出[自編回想卡](../tools/ceh_study/cards.tsv)。每堂一張，涵蓋 L16–30、L01–10。L11–15 仍可依弱項回查。卡片不含保留卷，不作原題覆蓋證據。
-- [Today 面板](../tools/ceh_study/panel.js)限本機 ceh 帳號。外掛及面板各約 15 秒更新，超過 50 秒或跨日就顯示無最新統計。到期數採 Anki 的 is:due，新卡數採未暫停且未擱置的新卡總量，可能超過當日學習上限。今日按台灣午夜切分，分列不同卡片數和評分次數。只交換彙總，保留人工計時、評分及任務狀態。未自動扣除 CEHP 用時或強制鎖定上限。
-- [隔離檢查](../tools/ceh_study/check.py)使用臨時收藏與官方排程器。驗證任務重匯、跨日期放卡、評分及統計讀取。正式資料已核對登入、27 項待辦及首日 1 張新卡。桌面操作、跨日真人回想、個人理解與考試結果另驗。停止服務用 `systemctl --user stop ceh-study.service`，重啟用 `systemctl --user start ceh-study.service`。更新程式時須另核對專用目錄的外掛副本，保留使用者資料。
+在 [StudyTracker CEH](http://127.0.0.1:8765/) 開啟 Today。先做已到期且前一輪完成的複習，再讀新課。雙堂日可將兩堂分開讀。用 Start 計時，休息時暫停，做完一項才勾一項。將當日合計與下一題記回日誌，避免重複加計。
 
-## 誰負責什麼
+| 項目 | 與上一次相隔 | 怎麼做 | 以 L16 為例 |
+|---|---|---|---|
+| 首讀 | D0 | 依題序讀完整堂，能說出一個判準。預留 30 分鐘 | 12/28 |
+| 第一次複習 | 1 天，D+1 | 關上講義，說出判準，再核對 | 12/29 |
+| 第二次複習 | 3 天，D+4 | 找一題容易混淆的原題，解釋如何排除另一選項 | 1/1 |
+| 第三次複習 | 5 天，D+9 | 遮住解析，獨立選答並說明理由。核對後結束 | 1/6 |
 
-| 資料 | 建議做法 | 理由 |
-|---|---|---|
-| 考試與時間 | Planning Markdown 保留 2027/1/27（三）13:00–17:00 的報名時段、週上限和固定行程。異動先提案，核准後改任務 | 卡片逾期不該移動考期或占用休息日 |
-| 今日工作 | [StudyTracker](https://github.com/Saxermi/study_tracker) 建一個 CEH 科目，每本書或一堂課是一項任務，獨立可完成的章節或題段才拆子任務。Week 排可用日，Today 選當日工作，Focus 記淨用時及續讀點 | 可比較預計與實際，也能避免把 300 個題位逐一建成待辦 |
-| 教材與測驗 | [原題課序](original-question-course-2026-12-09/README.md)管理來源與順序。[Block](block-learning-2026-12-08.md)負責診斷、不同情境複測與掌握度，私人紀錄保留本人作答 | 讀過解析、認出熟題和獨立解題是三種不同證據 |
-| 記憶 | [Anki](https://github.com/ankitects/anki) 以 CEH 牌組或既有牌組內的 CEH 標籤圈定範圍。每張卡的歷史、評分和下次日期由 Anki 管理 | 讓每個判斷各自調整間隔，避免另一套行事曆強迫重排 |
+每堂每次複習預留 3 分鐘，包含訂正。第三次仍有疑問就記下疑點，這一輪到此結束。暫停另排診斷、模考、Anki 到期卡或額外回合。首讀、回想、正式成績與 CEHP 實作分別記錄。
 
-## 一天如何接起來
+**中斷或漏讀**　只勾實際完成的項目。首讀中斷時保留下一題，先續讀，未讀完整堂就不開始複習。若完成日改變，從實際完成日依序加 1、3、5 天。漏掉一次複習時，後續間隔也從上次實際完成日算。先列出移動的日期、週用時與考前缺口，確認後再同步日誌、週計畫及任務。不得同日連補、增加第四輪或移動考試。1/17 之後才首讀完的課，考前無法按原間隔完成三次，直接標明缺口。
 
-1. **週初選範圍。** 從上次實讀處對照課序，列出書名與版次、課次、章頁或題號、預計分鐘、完成條件。計畫日期與考試期限分開。原因是一天沒讀完，隔天仍要看得到真正的起點。
-2. **當日只開一份清單。** 沿用既有 08:00 菜單的日期與續做位置，若有啟用 Block 就先看 status 和 resume。StudyTracker 列「續讀」「到期回想」「未見複測」中當日適用的項目。Anki 只看 CEH 範圍，區分待複習與新卡。重開同日清單沿用原任務，避免重複提醒。
-3. **先算能用的時間。** 當次上限取可用分鐘、240 減本週 CEH 與 CEHP 合計已用及仍需預留的分鐘、正式課日當天剩餘自學額度三者最小值，最低為零。正式課日額度為 25 分鐘減當天已用，其他日省略此項。每筆預留轉為實際時先解除對應預留。額度不足只保留續點，避免超排。
-4. **閉卷後再看提示。** 若同一概念今天同時有 Block 和 Anki，先做未見變式，寫下選項、信心和判準，再看解析。若當天已看過提示，標記曝光，另選未見題。卡片仍到期時有時間才實際翻卡評分，否則留在佇列。這能避免剛看過的答案抬高首答成績。
-5. **實讀與收尾。** 計時包含閱讀、製卡、回想和訂正，休息暫停。只在 StudyTracker 計一次，Anki 的答卡秒數只供估量。若使用 Block 計時欄，填當天含 CEHP 的合計取代原值。Planning 只回填狀態、實際合計與下一步，三處分鐘不可相加。
+## 每週容量
 
-例子供試排。若某天可用 30 分鐘且週額度夠，先用 8 分鐘閉卷複測及回想，17 分鐘續讀，5 分鐘訂正、製卡及記錄。若正式課日還有完整 25 分鐘，可試 7／14／4 分鐘。若本週已用 224 分鐘且無其他預留，最多只剩 16 分鐘。複習優先時先縮新讀範圍，課序優先時保留續讀段並記下未處理的到期量。兩種取捨待選。
+每週一、五、六、日各首讀一堂，二、三、四各兩堂。保留平日 L16–L30 的原課序，在雙堂日和週末依序加入 L01–L15。上次把 L01–L10 放在 1/18 統整、1/25 起綜合複習的安排已由本表取代。
 
-| 示範任務，非實績 | 如何填寫 | 用途 |
-|---|---|---|
-| 計畫 | CEH / L16 / 第 1–3 題，關書說明一個判斷依據 | 把「讀完」變成可以核對的範圍 |
-| 中斷 | 假設只讀完第 2 題，標為進行中，續點填第 3 題 | 已用時間可保存，不勾整堂完成 |
-| 回想 | 標籤 CEH、L16、概念代號，背面附來源題位與判準 | 換書或遇到相同考點仍能回查 |
-| 回報 | 讀至第 2 題，剩第 3 題，另有一個判準需換例驗證 | 明天能直接開始，正式作答另存 |
+| 週計畫 | 首讀範圍 | 首讀 | 複習 | 預估分鐘 |
+|---|---|---:|---:|---:|
+| [12/28–1/3](../../planning-everything-track/weeks/2026-W53/weekly-plan.md#ceh-0127) | L16–20、L01–05 | 10 | 14 | 342 |
+| [1/4–1/10](../../planning-everything-track/weeks/2027-W01/weekly-plan.md#ceh-0127) | L21–25、L06–10 | 10 | 28 | 384 |
+| [1/11–1/17](../../planning-everything-track/weeks/2027-W02/weekly-plan.md#ceh-0127) | L26–30、L11–15 | 10 | 30 | 390 |
+| [1/18–1/24](../../planning-everything-track/weeks/2027-W03/weekly-plan.md#ceh-0127) | 只做到期複習 | 0 | 16 | 48 |
+| [1/25–1/26](../../planning-everything-track/weeks/2027-W04/weekly-plan.md#ceh-0127) | L14、L15 各最後一次複習 | 0 | 2 | 6 |
+| **合計** | 30 堂 | **30** | **90** | **1,170** |
+
+本次考前 CEH 與 CEHP 自學共用上限暫由每週 240 分鐘調到 **390 分鐘（6.5 小時）**。以台灣時間、週一至週日計。考後回到每週 240 分鐘，同週已用時間照計。正式班課日自學仍最多 25 分鐘。容量為 Red 時只保留一次最多 25 分鐘的學習，留下結果或續點。固定行程、睡眠與家庭時間照常保留。
+
+1/11–1/17 的 390 分鐘已用滿預算。若另有 CEHP、實讀較久或當天可用時間不足，先暫停選做內容，再標明未完成範圍。當日能用的時間取實際空檔、扣除已用及預留後的週餘額、正式班課日剩餘額度三者最小值，最低為零。預留轉為實際時只計一次。
+
+<a id="by-lesson"></a>
+## 依課號查首讀與複習日期
+
+表內皆為計畫，實讀以本人完成紀錄為準。點選課名可回查題序，點選日期可開啟當日日誌。
+
+| 課次與主題 | 首讀 | 第一次 | 第二次 | 第三次 |
+|---|---|---|---|---|
+| [L16 降低社交工程風險](original-question-course-2026-12-09/README.md#l16) | [12/28](../../planning-everything-track/weeks/2026-W53/days/2026-12-28.md#ceh-study) | [12/29](../../planning-everything-track/weeks/2026-W53/days/2026-12-29.md#ceh-study) | [1/1](../../planning-everything-track/weeks/2026-W53/days/2027-01-01.md#ceh-study) | [1/6](../../planning-everything-track/weeks/2027-W01/days/2027-01-06.md#ceh-study) |
+| [L17 用變化點辨認可用性異常](original-question-course-2026-12-09/README.md#l17) | [12/29](../../planning-everything-track/weeks/2026-W53/days/2026-12-29.md#ceh-study) | [12/30](../../planning-everything-track/weeks/2026-W53/days/2026-12-30.md#ceh-study) | [1/2](../../planning-everything-track/weeks/2026-W53/days/2027-01-02.md#ceh-study) | [1/7](../../planning-everything-track/weeks/2027-W01/days/2027-01-07.md#ceh-study) |
+| [L18 按瓶頸選擇緩解措施](original-question-course-2026-12-09/README.md#l18) | [12/30](../../planning-everything-track/weeks/2026-W53/days/2026-12-30.md#ceh-study) | [12/31](../../planning-everything-track/weeks/2026-W53/days/2026-12-31.md#ceh-study) | [1/3](../../planning-everything-track/weeks/2026-W53/days/2027-01-03.md#ceh-study) | [1/8](../../planning-everything-track/weeks/2027-W01/days/2027-01-08.md#ceh-study) |
+| [L19 工作階段識別值的生命週期](original-question-course-2026-12-09/README.md#l19) | [12/31](../../planning-everything-track/weeks/2026-W53/days/2026-12-31.md#ceh-study) | [1/1](../../planning-everything-track/weeks/2026-W53/days/2027-01-01.md#ceh-study) | [1/4](../../planning-everything-track/weeks/2027-W01/days/2027-01-04.md#ceh-study) | [1/9](../../planning-everything-track/weeks/2027-W01/days/2027-01-09.md#ceh-study) |
+| [L20 IDS 與 IPS 的處置差異](original-question-course-2026-12-09/README.md#l20) | [1/1](../../planning-everything-track/weeks/2026-W53/days/2027-01-01.md#ceh-study) | [1/2](../../planning-everything-track/weeks/2026-W53/days/2027-01-02.md#ceh-study) | [1/5](../../planning-everything-track/weeks/2027-W01/days/2027-01-05.md#ceh-study) | [1/10](../../planning-everything-track/weeks/2027-W01/days/2027-01-10.md#ceh-study) |
+| [L21 從偵測落差回到邊界證據](original-question-course-2026-12-09/README.md#l21) | [1/4](../../planning-everything-track/weeks/2027-W01/days/2027-01-04.md#ceh-study) | [1/5](../../planning-everything-track/weeks/2027-W01/days/2027-01-05.md#ceh-study) | [1/8](../../planning-everything-track/weeks/2027-W01/days/2027-01-08.md#ceh-study) | [1/13](../../planning-everything-track/weeks/2027-W02/days/2027-01-13.md#ceh-study) |
+| [L22 Web 伺服器加固與驗證](original-question-course-2026-12-09/README.md#l22) | [1/5](../../planning-everything-track/weeks/2027-W01/days/2027-01-05.md#ceh-study) | [1/6](../../planning-everything-track/weeks/2027-W01/days/2027-01-06.md#ceh-study) | [1/9](../../planning-everything-track/weeks/2027-W01/days/2027-01-09.md#ceh-study) | [1/14](../../planning-everything-track/weeks/2027-W02/days/2027-01-14.md#ceh-study) |
+| [L23 從信任邊界辨認 XSS](original-question-course-2026-12-09/README.md#l23) | [1/6](../../planning-everything-track/weeks/2027-W01/days/2027-01-06.md#ceh-study) | [1/7](../../planning-everything-track/weeks/2027-W01/days/2027-01-07.md#ceh-study) | [1/10](../../planning-everything-track/weeks/2027-W01/days/2027-01-10.md#ceh-study) | [1/15](../../planning-everything-track/weeks/2027-W02/days/2027-01-15.md#ceh-study) |
+| [L24 錯誤回應揭露與安全設計](original-question-course-2026-12-09/README.md#l24) | [1/7](../../planning-everything-track/weeks/2027-W01/days/2027-01-07.md#ceh-study) | [1/8](../../planning-everything-track/weeks/2027-W01/days/2027-01-08.md#ceh-study) | [1/11](../../planning-everything-track/weeks/2027-W02/days/2027-01-11.md#ceh-study) | [1/16](../../planning-everything-track/weeks/2027-W02/days/2027-01-16.md#ceh-study) |
+| [L25 讓查詢結構和使用者資料分離](original-question-course-2026-12-09/README.md#l25) | [1/8](../../planning-everything-track/weeks/2027-W01/days/2027-01-08.md#ceh-study) | [1/9](../../planning-everything-track/weeks/2027-W01/days/2027-01-09.md#ceh-study) | [1/12](../../planning-everything-track/weeks/2027-W02/days/2027-01-12.md#ceh-study) | [1/17](../../planning-everything-track/weeks/2027-W02/days/2027-01-17.md#ceh-study) |
+| [L26 無線接入的集中式認證](original-question-course-2026-12-09/README.md#l26) | [1/11](../../planning-everything-track/weeks/2027-W02/days/2027-01-11.md#ceh-study) | [1/12](../../planning-everything-track/weeks/2027-W02/days/2027-01-12.md#ceh-study) | [1/15](../../planning-everything-track/weeks/2027-W02/days/2027-01-15.md#ceh-study) | [1/20](../../planning-everything-track/weeks/2027-W03/days/2027-01-20.md#ceh-study) |
+| [L27 區分裝置管理與 App 控制](original-question-course-2026-12-09/README.md#l27) | [1/12](../../planning-everything-track/weeks/2027-W02/days/2027-01-12.md#ceh-study) | [1/13](../../planning-everything-track/weeks/2027-W02/days/2027-01-13.md#ceh-study) | [1/16](../../planning-everything-track/weeks/2027-W02/days/2027-01-16.md#ceh-study) | [1/21](../../planning-everything-track/weeks/2027-W03/days/2027-01-21.md#ceh-study) |
+| [L28 驗證開機信任與現場影響](original-question-course-2026-12-09/README.md#l28) | [1/13](../../planning-everything-track/weeks/2027-W02/days/2027-01-13.md#ceh-study) | [1/14](../../planning-everything-track/weeks/2027-W02/days/2027-01-14.md#ceh-study) | [1/17](../../planning-everything-track/weeks/2027-W02/days/2027-01-17.md#ceh-study) | [1/22](../../planning-everything-track/weeks/2027-W03/days/2027-01-22.md#ceh-study) |
+| [L29 雲端身分撤權與查核](original-question-course-2026-12-09/README.md#l29) | [1/14](../../planning-everything-track/weeks/2027-W02/days/2027-01-14.md#ceh-study) | [1/15](../../planning-everything-track/weeks/2027-W02/days/2027-01-15.md#ceh-study) | [1/18](../../planning-everything-track/weeks/2027-W03/days/2027-01-18.md#ceh-study) | [1/23](../../planning-everything-track/weeks/2027-W03/days/2027-01-23.md#ceh-study) |
+| [L30 把 PKI 連回端點驗證](original-question-course-2026-12-09/README.md#l30) | [1/15](../../planning-everything-track/weeks/2027-W02/days/2027-01-15.md#ceh-study) | [1/16](../../planning-everything-track/weeks/2027-W02/days/2027-01-16.md#ceh-study) | [1/19](../../planning-everything-track/weeks/2027-W03/days/2027-01-19.md#ceh-study) | [1/24](../../planning-everything-track/weeks/2027-W03/days/2027-01-24.md#ceh-study) |
+| [L01 授權、範圍與責任](original-question-course-2026-12-09/README.md#l01) | [12/29](../../planning-everything-track/weeks/2026-W53/days/2026-12-29.md#ceh-study) | [12/30](../../planning-everything-track/weeks/2026-W53/days/2026-12-30.md#ceh-study) | [1/2](../../planning-everything-track/weeks/2026-W53/days/2027-01-02.md#ceh-study) | [1/7](../../planning-everything-track/weeks/2027-W01/days/2027-01-07.md#ceh-study) |
+| [L02 公開資料的變動監看](original-question-course-2026-12-09/README.md#l02) | [12/30](../../planning-everything-track/weeks/2026-W53/days/2026-12-30.md#ceh-study) | [12/31](../../planning-everything-track/weeks/2026-W53/days/2026-12-31.md#ceh-study) | [1/3](../../planning-everything-track/weeks/2026-W53/days/2027-01-03.md#ceh-study) | [1/8](../../planning-everything-track/weeks/2027-W01/days/2027-01-08.md#ceh-study) |
+| [L03 從公開暴露辨認足跡](original-question-course-2026-12-09/README.md#l03) | [12/31](../../planning-everything-track/weeks/2026-W53/days/2026-12-31.md#ceh-study) | [1/1](../../planning-everything-track/weeks/2026-W53/days/2027-01-01.md#ceh-study) | [1/4](../../planning-everything-track/weeks/2027-W01/days/2027-01-04.md#ceh-study) | [1/9](../../planning-everything-track/weeks/2027-W01/days/2027-01-09.md#ceh-study) |
+| [L04 服務與連接埠](original-question-course-2026-12-09/README.md#l04) | [1/2](../../planning-everything-track/weeks/2026-W53/days/2027-01-02.md#ceh-study) | [1/3](../../planning-everything-track/weeks/2026-W53/days/2027-01-03.md#ceh-study) | [1/6](../../planning-everything-track/weeks/2027-W01/days/2027-01-06.md#ceh-study) | [1/11](../../planning-everything-track/weeks/2027-W02/days/2027-01-11.md#ceh-study) |
+| [L05 服務橫幅與版本線索](original-question-course-2026-12-09/README.md#l05) | [1/3](../../planning-everything-track/weeks/2026-W53/days/2027-01-03.md#ceh-study) | [1/4](../../planning-everything-track/weeks/2027-W01/days/2027-01-04.md#ceh-study) | [1/7](../../planning-everything-track/weeks/2027-W01/days/2027-01-07.md#ceh-study) | [1/12](../../planning-everything-track/weeks/2027-W02/days/2027-01-12.md#ceh-study) |
+| [L06 DNS 資料來源與完整性](original-question-course-2026-12-09/README.md#l06) | [1/5](../../planning-everything-track/weeks/2027-W01/days/2027-01-05.md#ceh-study) | [1/6](../../planning-everything-track/weeks/2027-W01/days/2027-01-06.md#ceh-study) | [1/9](../../planning-everything-track/weeks/2027-W01/days/2027-01-09.md#ceh-study) | [1/14](../../planning-everything-track/weeks/2027-W02/days/2027-01-14.md#ceh-study) |
+| [L07 目錄查詢的權限邊界](original-question-course-2026-12-09/README.md#l07) | [1/6](../../planning-everything-track/weeks/2027-W01/days/2027-01-06.md#ceh-study) | [1/7](../../planning-everything-track/weeks/2027-W01/days/2027-01-07.md#ceh-study) | [1/10](../../planning-everything-track/weeks/2027-W01/days/2027-01-10.md#ceh-study) | [1/15](../../planning-everything-track/weeks/2027-W02/days/2027-01-15.md#ceh-study) |
+| [L08 弱點分類與設計決策](original-question-course-2026-12-09/README.md#l08) | [1/7](../../planning-everything-track/weeks/2027-W01/days/2027-01-07.md#ceh-study) | [1/8](../../planning-everything-track/weeks/2027-W01/days/2027-01-08.md#ceh-study) | [1/11](../../planning-everything-track/weeks/2027-W02/days/2027-01-11.md#ceh-study) | [1/16](../../planning-everything-track/weeks/2027-W02/days/2027-01-16.md#ceh-study) |
+| [L09 修補後的結果驗證](original-question-course-2026-12-09/README.md#l09) | [1/9](../../planning-everything-track/weeks/2027-W01/days/2027-01-09.md#ceh-study) | [1/10](../../planning-everything-track/weeks/2027-W01/days/2027-01-10.md#ceh-study) | [1/13](../../planning-everything-track/weeks/2027-W02/days/2027-01-13.md#ceh-study) | [1/18](../../planning-everything-track/weeks/2027-W03/days/2027-01-18.md#ceh-study) |
+| [L10 密碼雜湊與鹽值](original-question-course-2026-12-09/README.md#l10) | [1/10](../../planning-everything-track/weeks/2027-W01/days/2027-01-10.md#ceh-study) | [1/11](../../planning-everything-track/weeks/2027-W02/days/2027-01-11.md#ceh-study) | [1/14](../../planning-everything-track/weeks/2027-W02/days/2027-01-14.md#ceh-study) | [1/19](../../planning-everything-track/weeks/2027-W03/days/2027-01-19.md#ceh-study) |
+| [L11 主機與外傳跡證](original-question-course-2026-12-09/README.md#l11) | [1/12](../../planning-everything-track/weeks/2027-W02/days/2027-01-12.md#ceh-study) | [1/13](../../planning-everything-track/weeks/2027-W02/days/2027-01-13.md#ceh-study) | [1/16](../../planning-everything-track/weeks/2027-W02/days/2027-01-16.md#ceh-study) | [1/21](../../planning-everything-track/weeks/2027-W03/days/2027-01-21.md#ceh-study) |
+| [L12 依觀測行為辨認惡意程式](original-question-course-2026-12-09/README.md#l12) | [1/13](../../planning-everything-track/weeks/2027-W02/days/2027-01-13.md#ceh-study) | [1/14](../../planning-everything-track/weeks/2027-W02/days/2027-01-14.md#ceh-study) | [1/17](../../planning-everything-track/weeks/2027-W02/days/2027-01-17.md#ceh-study) | [1/22](../../planning-everything-track/weeks/2027-W03/days/2027-01-22.md#ceh-study) |
+| [L13 用多項跡證評估端點事件](original-question-course-2026-12-09/README.md#l13) | [1/14](../../planning-everything-track/weeks/2027-W02/days/2027-01-14.md#ceh-study) | [1/15](../../planning-everything-track/weeks/2027-W02/days/2027-01-15.md#ceh-study) | [1/18](../../planning-everything-track/weeks/2027-W03/days/2027-01-18.md#ceh-study) | [1/23](../../planning-everything-track/weeks/2027-W03/days/2027-01-23.md#ceh-study) |
+| [L14 封包觀測與被動行為](original-question-course-2026-12-09/README.md#l14) | [1/16](../../planning-everything-track/weeks/2027-W02/days/2027-01-16.md#ceh-study) | [1/17](../../planning-everything-track/weeks/2027-W02/days/2027-01-17.md#ceh-study) | [1/20](../../planning-everything-track/weeks/2027-W03/days/2027-01-20.md#ceh-study) | [1/25](../../planning-everything-track/weeks/2027-W04/days/2027-01-25.md#ceh-study) |
+| [L15 區分全域、網段與埠防護](original-question-course-2026-12-09/README.md#l15) | [1/17](../../planning-everything-track/weeks/2027-W02/days/2027-01-17.md#ceh-study) | [1/18](../../planning-everything-track/weeks/2027-W03/days/2027-01-18.md#ceh-study) | [1/21](../../planning-everything-track/weeks/2027-W03/days/2027-01-21.md#ceh-study) | [1/26](../../planning-everything-track/weeks/2027-W04/days/2027-01-26.md#ceh-study) |
+
+## 本機任務與 Anki
+
+[任務檔](../tools/ceh_study/tasks.json)把每堂的首讀及三次複習分開，讓首讀未完及只完成部分複習的情形都能留下續點。新批次 `ceh-20270127-v2` 共 120 項。本機沿用舊版 27 項的識別碼，加上 93 項。舊版 1/25、1/26 的任務改為 L14、L15 第三次複習。日期是預定日，未完成的舊項目仍會留在 Today，時間與勾選由本人操作。清單不會自動改期或鎖住額度。
+
+- 開啟 Ubuntu 的 **StudyTracker CEH**。服務只聽本機，首次登入依私人檔案 `~/.local/share/ceh-study/first-login.txt`，更改密碼後以本人設定為準。計時資料在 `~/.local/share/ceh-study/tracker`。[本機服務](../tools/ceh_study/tracker.py)使用 [StudyTracker 匯入器](https://github.com/Saxermi/study_tracker/tree/32738b37cbea1628a15d3912710939464754b299)，依批次和外部識別碼去重。重開不覆蓋已記錄的進度。
+- [Anki CEH 外掛](../tools/ceh_study/addon.py)在本批次停發新卡，保留既有收藏、評分歷史與 FSRS 設定。[Today 面板](../tools/ceh_study/panel.js)只供本機 CEH 帳號查看，每 15 秒讀取一次彙總，超過 50 秒或跨日不沿用。無須為此另開 Anki。保留卷不進卡庫。
+- [隔離檢查](../tools/ceh_study/check.py)使用 uv tool 的 aqt 26.11 與臨時資料測試課次、間隔、分鐘、重複匯入與舊卡保留。程式驗證和教材交付不計為本人學習。若從舊版備份復原，先按外部識別碼比對原有任務，重匯會跳過同識別碼的項目，不能直接拿來改期。
+
+<details>
+<summary>保留的 Anki、Block 與串接設計（本輪停用獨立複習）</summary>
 
 ## 遺忘曲線如何影響明天的安排
 
@@ -51,18 +97,6 @@
 - **獨立檢核。** [Block 規則](block-learning/02-適應式排程.md)對錯答、猜中或提示後成功者隔日換例，理由不完整者 2–3 日內提取。[現行工具](../tools/block_learning/study.py)對首次完整答對安排隔日回訪，後續依表現參考首次成功後第 1、3、7、14、21 天。這些是概念複測節點，無須另建同日期卡片。正式錯題至少三個不同情境，保留首答與複測個別結果。暫時掌握至少七天後再用未見題閉卷說明，才評估穩定掌握。
 - **漏讀與積欠。** 回來時看實際到期量，優先檢查仍有誤解的概念。若複習已占滿分配時間，先停加新卡，保留未答卡的原日期。禁止代按評分或把未做項目算成錯答。若無資料顯示「無法讀取」，避免誤判為清空。
 
-## 考前週次與每週決策
-
-| 時段 | 現有基準與建議檢查 | 原因 |
-|---|---|---|
-| 12/28–1/3 | 課表 L16–20。先確認實際續點，以一個已讀概念走完一次跨日回想 | 可先發現重複計時與提示污染，避免一次匯入全題庫 |
-| 1/4–1/10 | L21–25。檢查預計及實際用時、未完範圍、到期積欠與失敗原因 | 決定是否縮小新增量，避免累積無法消化的卡片 |
-| 1/11–1/17 | L26–30。分列讀過、能回想、可用未見題解釋的範圍 | 1/15 是課表終點，實際缺口須另列 |
-| 1/18–1/24 | 1/18 L01–02、1/19 L03–04、1/20 L05–06、1/21 L07–08、1/22 L09–10。每堂先說一條判準，再對原題記一個混淆處。1/23–24 留彈性 | 先找出前十堂的概念缺口，再安排綜合複習。撤下本週完整模考，兩份完整卷的驗收仍待證 |
-| 1/25–1/27 | 1/25 串聯統整缺口與後續課次，1/26 選高信心錯題與易混淆判準，1/27 應試，查正式通知及交通。卡片排到考後但仍有疑慮的概念，考前另挑未見例檢核 | FSRS 不保證每張卡考前重現。考前不足七天的項目保留待驗，不壓縮驗收間隔 |
-
-每週用 [Anki 統計](https://docs.ankiweb.net/manual/stats)查看到期及回想表現，與 StudyTracker 實際用時、Block 未見首答答對數／有效題數和待複測數並列。無樣本標為未測。若熟卡順利但換題仍錯，優先改卡與補判準。若未見題穩定而複習時間過長，先合併重複卡、少加新卡，再評估目標保持率。單日小樣本只作提示。
-
 ## 串接取捨與後續驗收
 
 | 可選路徑 | 交接與失敗處理 | 取捨理由 |
@@ -72,3 +106,5 @@
 | 有限寫入 | 須另定允許物件及方向。以科目、日期、任務類型、來源段落識別同一任務，卡片以概念與判準識別。先預覽與備份，保留人工修改，衝突停寫，失敗還原測試副本 | 防止重跑產生重複任務或覆蓋排程。作答、信心、評分及考期保留人工決定 |
 
 目前採用單向統計和一次性任務匯入。每日開啟與計時交給本人，保護首答與個人取捨。自動改期、跨裝置同步與雙向寫回暫緩。正式試用要再確認同日重開接回原題、同卡多次評分、額度不足時保存續點、關閉 Anki 後不再顯示舊數字，以及次日開啟能取回到期項目。
+
+</details>

@@ -5,6 +5,7 @@
   panel.style.cssText = 'padding:1rem;margin-bottom:1rem;line-height:1.8';
   panel.dataset.noTranslate = '';
   anchor.before(panel);
+  const plan = 'CEH · 首讀完成後，依序隔 1、3、5 天複習，第三次結束。未讀完先續讀。Anki 統計僅供參考。';
   async function refresh() {
     if (!panel.getClientRects().length) return;
     try {
@@ -13,10 +14,10 @@
       if (!response.ok) throw Error();
       const s = await response.json();
       panel.textContent = s
-        ? `CEH · Anki  ${s.at.slice(11,19)}　到期 ${s.due} 張　新卡 ${s.new} 張　今日已答 ${s.cards} 張／${s.answers} 次　FSRS ${s.fsrs?'已啟用':'關閉'}`
-        : 'CEH · 暫無最新統計，請開啟 Anki CEH。先做未見題，再複習到期卡。';
+        ? `${plan}　${s.at.slice(11,19)} 今日已答 ${s.cards} 張／${s.answers} 次　到期 ${s.due} 張　新卡 ${s.new} 張　FSRS ${s.fsrs?'已啟用':'關閉'}`
+        : plan;
     } catch {
-      panel.textContent = 'CEH · 無法讀取統計，請查看 Anki。';
+      panel.textContent = 'CEH · 統計暫時無法讀取。';
     }
   }
   new IntersectionObserver(refresh).observe(panel);

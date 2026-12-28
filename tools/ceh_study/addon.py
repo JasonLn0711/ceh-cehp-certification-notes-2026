@@ -26,7 +26,11 @@ def snapshot(col):
 
 
 def release(col, folder, day):
-    tasks = json.loads((folder / "tasks.json").read_text())["tasks"]
+    plan = json.loads((folder / "tasks.json").read_text())
+    # The three scheduled recalls replace automatic card releases for this exam.
+    if plan["batch_id"] == "ceh-20270127-v2":
+        return
+    tasks = plan["tasks"]
     dates = {t["tags"][0]: t["planned_for"] for t in tasks if "tags" in t}
     released = set(col.get_config("ceh_released", []))
     deck = col.decks.id_for_name("CEH")

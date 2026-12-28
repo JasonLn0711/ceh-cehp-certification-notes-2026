@@ -1,3 +1,5 @@
+> **2026/12/28 起備考**　[從 L16 首讀，逐堂複習三次](study-plan/studytracker-anki-2026-12-28.md#ceh-0127)。下列六週課表保留教材編次，實讀日期以考前計畫為準。
+
 > **2026-12-09 現行教學規劃**　[原題導向六週 30 堂](study-plan/original-question-course-2026-12-09/README.md)。每週五天、每天一堂。先讀指定原題，再補解題所需概念。[Block 診斷與學習工具](study-plan/block-learning-2026-12-08.md)支援補強與複習。
 
 # CEH / CEHP Certification Notes 2026
@@ -84,10 +86,10 @@ learner completion keep separate evidence gates.
 
 ## How To Use This Repo
 
-1. 開啟[原題導向六週 30 堂教學計畫](study-plan/original-question-course-2026-12-09/README.md)，從 L01 或上次的續讀位置開始。
+1. 開啟[原題導向六週 30 堂教學計畫](study-plan/original-question-course-2026-12-09/README.md)，依[首讀日與三次複習日期](study-plan/studytracker-anki-2026-12-28.md#by-lesson)選課，未讀完先續讀。
 2. 先做本堂指定原題，再學所需的先備與核心微單元。回原題解釋判準，完成換情境檢核後記錄實際回答。
-3. 用 [Block 診斷與學習工具](study-plan/block-learning-2026-12-08.md)安排複習與補強。[正式題庫](assessments/practice-bank/README.md)、CEHP 實作及應考驗收各保留自己的證據。
-4. CEH 與 CEHP 共用每週 240 分鐘，正式課程日自學最多 25 分鐘。Planning 僅接收位置、狀態與容量。
+3. 本輪只在首讀後第 1、4、9 天複習。[Block 診斷與學習工具](study-plan/block-learning-2026-12-08.md)暫緩。[正式題庫](assessments/practice-bank/README.md)、CEHP 實作及應考驗收各保留自己的證據。
+4. 12/28 至 1/26，CEH 與 CEHP 自學共用每週 390 分鐘，考後恢復 240 分鐘。正式課程日自學最多 25 分鐘。Planning 僅接收位置、狀態與容量。
 
 
 ## Repo Map

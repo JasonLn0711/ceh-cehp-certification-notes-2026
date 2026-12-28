@@ -1,295 +1,122 @@
-{
-  "format": "studytracker.tasks.v1",
-  "batch_id": "ceh-20270127-v1",
-  "tasks": [
-    {
-      "external_id": "ceh-0127-L16",
-      "subject": "CEH",
-      "title": "研讀 L16｜降低社交工程風險",
-      "planned_for": "2026-12-28",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L16",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L17",
-      "subject": "CEH",
-      "title": "研讀 L17｜用變化點辨認可用性異常",
-      "planned_for": "2026-12-29",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L17",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L18",
-      "subject": "CEH",
-      "title": "研讀 L18｜按瓶頸選擇緩解措施",
-      "planned_for": "2026-12-30",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L18",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L19",
-      "subject": "CEH",
-      "title": "研讀 L19｜工作階段識別值的生命週期",
-      "planned_for": "2026-12-31",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L19",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L20",
-      "subject": "CEH",
-      "title": "研讀 L20｜IDS 與 IPS 的處置差異",
-      "planned_for": "2027-01-01",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L20",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L21",
-      "subject": "CEH",
-      "title": "研讀 L21｜從偵測落差回到邊界證據",
-      "planned_for": "2027-01-04",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L21",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L22",
-      "subject": "CEH",
-      "title": "研讀 L22｜Web 伺服器加固與驗證",
-      "planned_for": "2027-01-05",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L22",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L23",
-      "subject": "CEH",
-      "title": "研讀 L23｜從信任邊界辨認 XSS",
-      "planned_for": "2027-01-06",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L23",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L24",
-      "subject": "CEH",
-      "title": "研讀 L24｜錯誤回應揭露與安全設計",
-      "planned_for": "2027-01-07",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L24",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L25",
-      "subject": "CEH",
-      "title": "研讀 L25｜讓查詢結構和使用者資料分離",
-      "planned_for": "2027-01-08",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L25",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L26",
-      "subject": "CEH",
-      "title": "研讀 L26｜無線接入的集中式認證",
-      "planned_for": "2027-01-11",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L26",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L27",
-      "subject": "CEH",
-      "title": "研讀 L27｜區分裝置管理與 App 控制",
-      "planned_for": "2027-01-12",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L27",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L28",
-      "subject": "CEH",
-      "title": "研讀 L28｜驗證開機信任與現場影響",
-      "planned_for": "2027-01-13",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L28",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L29",
-      "subject": "CEH",
-      "title": "研讀 L29｜雲端身分撤權與查核",
-      "planned_for": "2027-01-14",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L29",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L30",
-      "subject": "CEH",
-      "title": "研讀 L30｜把 PKI 連回端點驗證",
-      "planned_for": "2027-01-15",
-      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L30",
-        "研讀"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L01",
-      "subject": "CEH",
-      "title": "統整 L01｜授權、範圍與責任",
-      "planned_for": "2027-01-18",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L01",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L02",
-      "subject": "CEH",
-      "title": "統整 L02｜公開資料的變動監看",
-      "planned_for": "2027-01-18",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L02",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L03",
-      "subject": "CEH",
-      "title": "統整 L03｜從公開暴露辨認足跡",
-      "planned_for": "2027-01-19",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L03",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L04",
-      "subject": "CEH",
-      "title": "統整 L04｜服務與連接埠",
-      "planned_for": "2027-01-19",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L04",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L05",
-      "subject": "CEH",
-      "title": "統整 L05｜服務橫幅與版本線索",
-      "planned_for": "2027-01-20",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L05",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L06",
-      "subject": "CEH",
-      "title": "統整 L06｜DNS 資料來源與完整性",
-      "planned_for": "2027-01-20",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L06",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L07",
-      "subject": "CEH",
-      "title": "統整 L07｜目錄查詢的權限邊界",
-      "planned_for": "2027-01-21",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L07",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L08",
-      "subject": "CEH",
-      "title": "統整 L08｜弱點分類與設計決策",
-      "planned_for": "2027-01-21",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L08",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L09",
-      "subject": "CEH",
-      "title": "統整 L09｜修補後的結果驗證",
-      "planned_for": "2027-01-22",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L09",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-L10",
-      "subject": "CEH",
-      "title": "統整 L10｜密碼雜湊與鹽值",
-      "planned_for": "2027-01-22",
-      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
-      "tags": [
-        "L10",
-        "統整"
-      ]
-    },
-    {
-      "external_id": "ceh-0127-final-25",
-      "subject": "CEH",
-      "title": "綜合複習｜優先訂正 L01–L10 統整缺口，串聯後續課次",
-      "planned_for": "2027-01-25",
-      "description": "先閉卷換例，再看 Anki 到期卡。時間到保存未完成項目。"
-    },
-    {
-      "external_id": "ceh-0127-final-26",
-      "subject": "CEH",
-      "title": "考前複習｜高信心錯題與易混淆判準，核對報到通知",
-      "planned_for": "2027-01-26",
-      "description": "先閉卷換例，再看 Anki 到期卡。時間到保存未完成項目。"
-    }
-  ]
-}
+{"format": "studytracker.tasks.v1", "batch_id": "ceh-20270127-v2", "tasks": [
+  {"external_id": "ceh-0127-L16", "subject": "CEH", "title": "首讀 L16｜降低社交工程風險", "planned_for": "2026-12-28", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L16", "首讀"]},
+  {"external_id": "ceh-0127-L16-R1", "subject": "CEH", "title": "第一次複習 L16｜降低社交工程風險", "planned_for": "2026-12-29", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L16", "第一次複習"]},
+  {"external_id": "ceh-0127-L17", "subject": "CEH", "title": "首讀 L17｜用變化點辨認可用性異常", "planned_for": "2026-12-29", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L17", "首讀"]},
+  {"external_id": "ceh-0127-L01", "subject": "CEH", "title": "首讀 L01｜授權、範圍與責任", "planned_for": "2026-12-29", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L01", "首讀"]},
+  {"external_id": "ceh-0127-L17-R1", "subject": "CEH", "title": "第一次複習 L17｜用變化點辨認可用性異常", "planned_for": "2026-12-30", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L17", "第一次複習"]},
+  {"external_id": "ceh-0127-L01-R1", "subject": "CEH", "title": "第一次複習 L01｜授權、範圍與責任", "planned_for": "2026-12-30", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L01", "第一次複習"]},
+  {"external_id": "ceh-0127-L18", "subject": "CEH", "title": "首讀 L18｜按瓶頸選擇緩解措施", "planned_for": "2026-12-30", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L18", "首讀"]},
+  {"external_id": "ceh-0127-L02", "subject": "CEH", "title": "首讀 L02｜公開資料的變動監看", "planned_for": "2026-12-30", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L02", "首讀"]},
+  {"external_id": "ceh-0127-L18-R1", "subject": "CEH", "title": "第一次複習 L18｜按瓶頸選擇緩解措施", "planned_for": "2026-12-31", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L18", "第一次複習"]},
+  {"external_id": "ceh-0127-L02-R1", "subject": "CEH", "title": "第一次複習 L02｜公開資料的變動監看", "planned_for": "2026-12-31", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L02", "第一次複習"]},
+  {"external_id": "ceh-0127-L19", "subject": "CEH", "title": "首讀 L19｜工作階段識別值的生命週期", "planned_for": "2026-12-31", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L19", "首讀"]},
+  {"external_id": "ceh-0127-L03", "subject": "CEH", "title": "首讀 L03｜從公開暴露辨認足跡", "planned_for": "2026-12-31", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L03", "首讀"]},
+  {"external_id": "ceh-0127-L19-R1", "subject": "CEH", "title": "第一次複習 L19｜工作階段識別值的生命週期", "planned_for": "2027-01-01", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L19", "第一次複習"]},
+  {"external_id": "ceh-0127-L03-R1", "subject": "CEH", "title": "第一次複習 L03｜從公開暴露辨認足跡", "planned_for": "2027-01-01", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L03", "第一次複習"]},
+  {"external_id": "ceh-0127-L16-R2", "subject": "CEH", "title": "第二次複習 L16｜降低社交工程風險", "planned_for": "2027-01-01", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L16", "第二次複習"]},
+  {"external_id": "ceh-0127-L20", "subject": "CEH", "title": "首讀 L20｜IDS 與 IPS 的處置差異", "planned_for": "2027-01-01", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L20", "首讀"]},
+  {"external_id": "ceh-0127-L20-R1", "subject": "CEH", "title": "第一次複習 L20｜IDS 與 IPS 的處置差異", "planned_for": "2027-01-02", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L20", "第一次複習"]},
+  {"external_id": "ceh-0127-L17-R2", "subject": "CEH", "title": "第二次複習 L17｜用變化點辨認可用性異常", "planned_for": "2027-01-02", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L17", "第二次複習"]},
+  {"external_id": "ceh-0127-L01-R2", "subject": "CEH", "title": "第二次複習 L01｜授權、範圍與責任", "planned_for": "2027-01-02", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L01", "第二次複習"]},
+  {"external_id": "ceh-0127-L04", "subject": "CEH", "title": "首讀 L04｜服務與連接埠", "planned_for": "2027-01-02", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L04", "首讀"]},
+  {"external_id": "ceh-0127-L04-R1", "subject": "CEH", "title": "第一次複習 L04｜服務與連接埠", "planned_for": "2027-01-03", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L04", "第一次複習"]},
+  {"external_id": "ceh-0127-L18-R2", "subject": "CEH", "title": "第二次複習 L18｜按瓶頸選擇緩解措施", "planned_for": "2027-01-03", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L18", "第二次複習"]},
+  {"external_id": "ceh-0127-L02-R2", "subject": "CEH", "title": "第二次複習 L02｜公開資料的變動監看", "planned_for": "2027-01-03", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L02", "第二次複習"]},
+  {"external_id": "ceh-0127-L05", "subject": "CEH", "title": "首讀 L05｜服務橫幅與版本線索", "planned_for": "2027-01-03", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L05", "首讀"]},
+  {"external_id": "ceh-0127-L05-R1", "subject": "CEH", "title": "第一次複習 L05｜服務橫幅與版本線索", "planned_for": "2027-01-04", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L05", "第一次複習"]},
+  {"external_id": "ceh-0127-L19-R2", "subject": "CEH", "title": "第二次複習 L19｜工作階段識別值的生命週期", "planned_for": "2027-01-04", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L19", "第二次複習"]},
+  {"external_id": "ceh-0127-L03-R2", "subject": "CEH", "title": "第二次複習 L03｜從公開暴露辨認足跡", "planned_for": "2027-01-04", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L03", "第二次複習"]},
+  {"external_id": "ceh-0127-L21", "subject": "CEH", "title": "首讀 L21｜從偵測落差回到邊界證據", "planned_for": "2027-01-04", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L21", "首讀"]},
+  {"external_id": "ceh-0127-L21-R1", "subject": "CEH", "title": "第一次複習 L21｜從偵測落差回到邊界證據", "planned_for": "2027-01-05", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L21", "第一次複習"]},
+  {"external_id": "ceh-0127-L20-R2", "subject": "CEH", "title": "第二次複習 L20｜IDS 與 IPS 的處置差異", "planned_for": "2027-01-05", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L20", "第二次複習"]},
+  {"external_id": "ceh-0127-L22", "subject": "CEH", "title": "首讀 L22｜Web 伺服器加固與驗證", "planned_for": "2027-01-05", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L22", "首讀"]},
+  {"external_id": "ceh-0127-L06", "subject": "CEH", "title": "首讀 L06｜DNS 資料來源與完整性", "planned_for": "2027-01-05", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L06", "首讀"]},
+  {"external_id": "ceh-0127-L22-R1", "subject": "CEH", "title": "第一次複習 L22｜Web 伺服器加固與驗證", "planned_for": "2027-01-06", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L22", "第一次複習"]},
+  {"external_id": "ceh-0127-L06-R1", "subject": "CEH", "title": "第一次複習 L06｜DNS 資料來源與完整性", "planned_for": "2027-01-06", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L06", "第一次複習"]},
+  {"external_id": "ceh-0127-L04-R2", "subject": "CEH", "title": "第二次複習 L04｜服務與連接埠", "planned_for": "2027-01-06", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L04", "第二次複習"]},
+  {"external_id": "ceh-0127-L16-R3", "subject": "CEH", "title": "第三次複習 L16｜降低社交工程風險", "planned_for": "2027-01-06", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L16", "第三次複習"]},
+  {"external_id": "ceh-0127-L23", "subject": "CEH", "title": "首讀 L23｜從信任邊界辨認 XSS", "planned_for": "2027-01-06", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L23", "首讀"]},
+  {"external_id": "ceh-0127-L07", "subject": "CEH", "title": "首讀 L07｜目錄查詢的權限邊界", "planned_for": "2027-01-06", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L07", "首讀"]},
+  {"external_id": "ceh-0127-L23-R1", "subject": "CEH", "title": "第一次複習 L23｜從信任邊界辨認 XSS", "planned_for": "2027-01-07", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L23", "第一次複習"]},
+  {"external_id": "ceh-0127-L07-R1", "subject": "CEH", "title": "第一次複習 L07｜目錄查詢的權限邊界", "planned_for": "2027-01-07", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L07", "第一次複習"]},
+  {"external_id": "ceh-0127-L05-R2", "subject": "CEH", "title": "第二次複習 L05｜服務橫幅與版本線索", "planned_for": "2027-01-07", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L05", "第二次複習"]},
+  {"external_id": "ceh-0127-L17-R3", "subject": "CEH", "title": "第三次複習 L17｜用變化點辨認可用性異常", "planned_for": "2027-01-07", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L17", "第三次複習"]},
+  {"external_id": "ceh-0127-L01-R3", "subject": "CEH", "title": "第三次複習 L01｜授權、範圍與責任", "planned_for": "2027-01-07", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L01", "第三次複習"]},
+  {"external_id": "ceh-0127-L24", "subject": "CEH", "title": "首讀 L24｜錯誤回應揭露與安全設計", "planned_for": "2027-01-07", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L24", "首讀"]},
+  {"external_id": "ceh-0127-L08", "subject": "CEH", "title": "首讀 L08｜弱點分類與設計決策", "planned_for": "2027-01-07", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L08", "首讀"]},
+  {"external_id": "ceh-0127-L24-R1", "subject": "CEH", "title": "第一次複習 L24｜錯誤回應揭露與安全設計", "planned_for": "2027-01-08", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L24", "第一次複習"]},
+  {"external_id": "ceh-0127-L08-R1", "subject": "CEH", "title": "第一次複習 L08｜弱點分類與設計決策", "planned_for": "2027-01-08", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L08", "第一次複習"]},
+  {"external_id": "ceh-0127-L21-R2", "subject": "CEH", "title": "第二次複習 L21｜從偵測落差回到邊界證據", "planned_for": "2027-01-08", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L21", "第二次複習"]},
+  {"external_id": "ceh-0127-L18-R3", "subject": "CEH", "title": "第三次複習 L18｜按瓶頸選擇緩解措施", "planned_for": "2027-01-08", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L18", "第三次複習"]},
+  {"external_id": "ceh-0127-L02-R3", "subject": "CEH", "title": "第三次複習 L02｜公開資料的變動監看", "planned_for": "2027-01-08", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L02", "第三次複習"]},
+  {"external_id": "ceh-0127-L25", "subject": "CEH", "title": "首讀 L25｜讓查詢結構和使用者資料分離", "planned_for": "2027-01-08", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L25", "首讀"]},
+  {"external_id": "ceh-0127-L25-R1", "subject": "CEH", "title": "第一次複習 L25｜讓查詢結構和使用者資料分離", "planned_for": "2027-01-09", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L25", "第一次複習"]},
+  {"external_id": "ceh-0127-L22-R2", "subject": "CEH", "title": "第二次複習 L22｜Web 伺服器加固與驗證", "planned_for": "2027-01-09", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L22", "第二次複習"]},
+  {"external_id": "ceh-0127-L06-R2", "subject": "CEH", "title": "第二次複習 L06｜DNS 資料來源與完整性", "planned_for": "2027-01-09", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L06", "第二次複習"]},
+  {"external_id": "ceh-0127-L19-R3", "subject": "CEH", "title": "第三次複習 L19｜工作階段識別值的生命週期", "planned_for": "2027-01-09", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L19", "第三次複習"]},
+  {"external_id": "ceh-0127-L03-R3", "subject": "CEH", "title": "第三次複習 L03｜從公開暴露辨認足跡", "planned_for": "2027-01-09", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L03", "第三次複習"]},
+  {"external_id": "ceh-0127-L09", "subject": "CEH", "title": "首讀 L09｜修補後的結果驗證", "planned_for": "2027-01-09", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L09", "首讀"]},
+  {"external_id": "ceh-0127-L09-R1", "subject": "CEH", "title": "第一次複習 L09｜修補後的結果驗證", "planned_for": "2027-01-10", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L09", "第一次複習"]},
+  {"external_id": "ceh-0127-L23-R2", "subject": "CEH", "title": "第二次複習 L23｜從信任邊界辨認 XSS", "planned_for": "2027-01-10", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L23", "第二次複習"]},
+  {"external_id": "ceh-0127-L07-R2", "subject": "CEH", "title": "第二次複習 L07｜目錄查詢的權限邊界", "planned_for": "2027-01-10", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L07", "第二次複習"]},
+  {"external_id": "ceh-0127-L20-R3", "subject": "CEH", "title": "第三次複習 L20｜IDS 與 IPS 的處置差異", "planned_for": "2027-01-10", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L20", "第三次複習"]},
+  {"external_id": "ceh-0127-L10", "subject": "CEH", "title": "首讀 L10｜密碼雜湊與鹽值", "planned_for": "2027-01-10", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L10", "首讀"]},
+  {"external_id": "ceh-0127-L10-R1", "subject": "CEH", "title": "第一次複習 L10｜密碼雜湊與鹽值", "planned_for": "2027-01-11", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L10", "第一次複習"]},
+  {"external_id": "ceh-0127-L24-R2", "subject": "CEH", "title": "第二次複習 L24｜錯誤回應揭露與安全設計", "planned_for": "2027-01-11", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L24", "第二次複習"]},
+  {"external_id": "ceh-0127-L08-R2", "subject": "CEH", "title": "第二次複習 L08｜弱點分類與設計決策", "planned_for": "2027-01-11", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L08", "第二次複習"]},
+  {"external_id": "ceh-0127-L04-R3", "subject": "CEH", "title": "第三次複習 L04｜服務與連接埠", "planned_for": "2027-01-11", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L04", "第三次複習"]},
+  {"external_id": "ceh-0127-L26", "subject": "CEH", "title": "首讀 L26｜無線接入的集中式認證", "planned_for": "2027-01-11", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L26", "首讀"]},
+  {"external_id": "ceh-0127-L26-R1", "subject": "CEH", "title": "第一次複習 L26｜無線接入的集中式認證", "planned_for": "2027-01-12", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L26", "第一次複習"]},
+  {"external_id": "ceh-0127-L25-R2", "subject": "CEH", "title": "第二次複習 L25｜讓查詢結構和使用者資料分離", "planned_for": "2027-01-12", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L25", "第二次複習"]},
+  {"external_id": "ceh-0127-L05-R3", "subject": "CEH", "title": "第三次複習 L05｜服務橫幅與版本線索", "planned_for": "2027-01-12", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L05", "第三次複習"]},
+  {"external_id": "ceh-0127-L27", "subject": "CEH", "title": "首讀 L27｜區分裝置管理與 App 控制", "planned_for": "2027-01-12", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L27", "首讀"]},
+  {"external_id": "ceh-0127-L11", "subject": "CEH", "title": "首讀 L11｜主機與外傳跡證", "planned_for": "2027-01-12", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L11", "首讀"]},
+  {"external_id": "ceh-0127-L27-R1", "subject": "CEH", "title": "第一次複習 L27｜區分裝置管理與 App 控制", "planned_for": "2027-01-13", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L27", "第一次複習"]},
+  {"external_id": "ceh-0127-L11-R1", "subject": "CEH", "title": "第一次複習 L11｜主機與外傳跡證", "planned_for": "2027-01-13", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L11", "第一次複習"]},
+  {"external_id": "ceh-0127-L09-R2", "subject": "CEH", "title": "第二次複習 L09｜修補後的結果驗證", "planned_for": "2027-01-13", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L09", "第二次複習"]},
+  {"external_id": "ceh-0127-L21-R3", "subject": "CEH", "title": "第三次複習 L21｜從偵測落差回到邊界證據", "planned_for": "2027-01-13", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L21", "第三次複習"]},
+  {"external_id": "ceh-0127-L28", "subject": "CEH", "title": "首讀 L28｜驗證開機信任與現場影響", "planned_for": "2027-01-13", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L28", "首讀"]},
+  {"external_id": "ceh-0127-L12", "subject": "CEH", "title": "首讀 L12｜依觀測行為辨認惡意程式", "planned_for": "2027-01-13", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L12", "首讀"]},
+  {"external_id": "ceh-0127-L28-R1", "subject": "CEH", "title": "第一次複習 L28｜驗證開機信任與現場影響", "planned_for": "2027-01-14", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L28", "第一次複習"]},
+  {"external_id": "ceh-0127-L12-R1", "subject": "CEH", "title": "第一次複習 L12｜依觀測行為辨認惡意程式", "planned_for": "2027-01-14", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L12", "第一次複習"]},
+  {"external_id": "ceh-0127-L10-R2", "subject": "CEH", "title": "第二次複習 L10｜密碼雜湊與鹽值", "planned_for": "2027-01-14", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L10", "第二次複習"]},
+  {"external_id": "ceh-0127-L22-R3", "subject": "CEH", "title": "第三次複習 L22｜Web 伺服器加固與驗證", "planned_for": "2027-01-14", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L22", "第三次複習"]},
+  {"external_id": "ceh-0127-L06-R3", "subject": "CEH", "title": "第三次複習 L06｜DNS 資料來源與完整性", "planned_for": "2027-01-14", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L06", "第三次複習"]},
+  {"external_id": "ceh-0127-L29", "subject": "CEH", "title": "首讀 L29｜雲端身分撤權與查核", "planned_for": "2027-01-14", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L29", "首讀"]},
+  {"external_id": "ceh-0127-L13", "subject": "CEH", "title": "首讀 L13｜用多項跡證評估端點事件", "planned_for": "2027-01-14", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L13", "首讀"]},
+  {"external_id": "ceh-0127-L29-R1", "subject": "CEH", "title": "第一次複習 L29｜雲端身分撤權與查核", "planned_for": "2027-01-15", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L29", "第一次複習"]},
+  {"external_id": "ceh-0127-L13-R1", "subject": "CEH", "title": "第一次複習 L13｜用多項跡證評估端點事件", "planned_for": "2027-01-15", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L13", "第一次複習"]},
+  {"external_id": "ceh-0127-L26-R2", "subject": "CEH", "title": "第二次複習 L26｜無線接入的集中式認證", "planned_for": "2027-01-15", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L26", "第二次複習"]},
+  {"external_id": "ceh-0127-L23-R3", "subject": "CEH", "title": "第三次複習 L23｜從信任邊界辨認 XSS", "planned_for": "2027-01-15", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L23", "第三次複習"]},
+  {"external_id": "ceh-0127-L07-R3", "subject": "CEH", "title": "第三次複習 L07｜目錄查詢的權限邊界", "planned_for": "2027-01-15", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L07", "第三次複習"]},
+  {"external_id": "ceh-0127-L30", "subject": "CEH", "title": "首讀 L30｜把 PKI 連回端點驗證", "planned_for": "2027-01-15", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L30", "首讀"]},
+  {"external_id": "ceh-0127-L30-R1", "subject": "CEH", "title": "第一次複習 L30｜把 PKI 連回端點驗證", "planned_for": "2027-01-16", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L30", "第一次複習"]},
+  {"external_id": "ceh-0127-L27-R2", "subject": "CEH", "title": "第二次複習 L27｜區分裝置管理與 App 控制", "planned_for": "2027-01-16", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L27", "第二次複習"]},
+  {"external_id": "ceh-0127-L11-R2", "subject": "CEH", "title": "第二次複習 L11｜主機與外傳跡證", "planned_for": "2027-01-16", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L11", "第二次複習"]},
+  {"external_id": "ceh-0127-L24-R3", "subject": "CEH", "title": "第三次複習 L24｜錯誤回應揭露與安全設計", "planned_for": "2027-01-16", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L24", "第三次複習"]},
+  {"external_id": "ceh-0127-L08-R3", "subject": "CEH", "title": "第三次複習 L08｜弱點分類與設計決策", "planned_for": "2027-01-16", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L08", "第三次複習"]},
+  {"external_id": "ceh-0127-L14", "subject": "CEH", "title": "首讀 L14｜封包觀測與被動行為", "planned_for": "2027-01-16", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L14", "首讀"]},
+  {"external_id": "ceh-0127-L14-R1", "subject": "CEH", "title": "第一次複習 L14｜封包觀測與被動行為", "planned_for": "2027-01-17", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L14", "第一次複習"]},
+  {"external_id": "ceh-0127-L28-R2", "subject": "CEH", "title": "第二次複習 L28｜驗證開機信任與現場影響", "planned_for": "2027-01-17", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L28", "第二次複習"]},
+  {"external_id": "ceh-0127-L12-R2", "subject": "CEH", "title": "第二次複習 L12｜依觀測行為辨認惡意程式", "planned_for": "2027-01-17", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L12", "第二次複習"]},
+  {"external_id": "ceh-0127-L25-R3", "subject": "CEH", "title": "第三次複習 L25｜讓查詢結構和使用者資料分離", "planned_for": "2027-01-17", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L25", "第三次複習"]},
+  {"external_id": "ceh-0127-L15", "subject": "CEH", "title": "首讀 L15｜區分全域、網段與埠防護", "planned_for": "2027-01-17", "planned_minutes": 30, "description": "依題序讀完整堂，記下一個判準。沒讀完就留下一題，完成後才起算複習。", "tags": ["L15", "首讀"]},
+  {"external_id": "ceh-0127-L15-R1", "subject": "CEH", "title": "第一次複習 L15｜區分全域、網段與埠防護", "planned_for": "2027-01-18", "planned_minutes": 3, "description": "先確認已首讀。閉卷說出一個核心判準，再核對講義。", "tags": ["L15", "第一次複習"]},
+  {"external_id": "ceh-0127-L29-R2", "subject": "CEH", "title": "第二次複習 L29｜雲端身分撤權與查核", "planned_for": "2027-01-18", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L29", "第二次複習"]},
+  {"external_id": "ceh-0127-L13-R2", "subject": "CEH", "title": "第二次複習 L13｜用多項跡證評估端點事件", "planned_for": "2027-01-18", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L13", "第二次複習"]},
+  {"external_id": "ceh-0127-L09-R3", "subject": "CEH", "title": "第三次複習 L09｜修補後的結果驗證", "planned_for": "2027-01-18", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L09", "第三次複習"]},
+  {"external_id": "ceh-0127-L30-R2", "subject": "CEH", "title": "第二次複習 L30｜把 PKI 連回端點驗證", "planned_for": "2027-01-19", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L30", "第二次複習"]},
+  {"external_id": "ceh-0127-L10-R3", "subject": "CEH", "title": "第三次複習 L10｜密碼雜湊與鹽值", "planned_for": "2027-01-19", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L10", "第三次複習"]},
+  {"external_id": "ceh-0127-L14-R2", "subject": "CEH", "title": "第二次複習 L14｜封包觀測與被動行為", "planned_for": "2027-01-20", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L14", "第二次複習"]},
+  {"external_id": "ceh-0127-L26-R3", "subject": "CEH", "title": "第三次複習 L26｜無線接入的集中式認證", "planned_for": "2027-01-20", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L26", "第三次複習"]},
+  {"external_id": "ceh-0127-L15-R2", "subject": "CEH", "title": "第二次複習 L15｜區分全域、網段與埠防護", "planned_for": "2027-01-21", "planned_minutes": 3, "description": "先確認已做第一次複習。找一題容易混淆的原題，說明如何排除另一選項。", "tags": ["L15", "第二次複習"]},
+  {"external_id": "ceh-0127-L27-R3", "subject": "CEH", "title": "第三次複習 L27｜區分裝置管理與 App 控制", "planned_for": "2027-01-21", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L27", "第三次複習"]},
+  {"external_id": "ceh-0127-L11-R3", "subject": "CEH", "title": "第三次複習 L11｜主機與外傳跡證", "planned_for": "2027-01-21", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L11", "第三次複習"]},
+  {"external_id": "ceh-0127-L28-R3", "subject": "CEH", "title": "第三次複習 L28｜驗證開機信任與現場影響", "planned_for": "2027-01-22", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L28", "第三次複習"]},
+  {"external_id": "ceh-0127-L12-R3", "subject": "CEH", "title": "第三次複習 L12｜依觀測行為辨認惡意程式", "planned_for": "2027-01-22", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L12", "第三次複習"]},
+  {"external_id": "ceh-0127-L29-R3", "subject": "CEH", "title": "第三次複習 L29｜雲端身分撤權與查核", "planned_for": "2027-01-23", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L29", "第三次複習"]},
+  {"external_id": "ceh-0127-L13-R3", "subject": "CEH", "title": "第三次複習 L13｜用多項跡證評估端點事件", "planned_for": "2027-01-23", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L13", "第三次複習"]},
+  {"external_id": "ceh-0127-L30-R3", "subject": "CEH", "title": "第三次複習 L30｜把 PKI 連回端點驗證", "planned_for": "2027-01-24", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L30", "第三次複習"]},
+  {"external_id": "ceh-0127-final-25", "subject": "CEH", "title": "第三次複習 L14｜封包觀測與被動行為", "planned_for": "2027-01-25", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L14", "第三次複習"]},
+  {"external_id": "ceh-0127-final-26", "subject": "CEH", "title": "第三次複習 L15｜區分全域、網段與埠防護", "planned_for": "2027-01-26", "planned_minutes": 3, "description": "先確認已做第二次複習。遮住解析，獨立選答並說明理由，核對後結束本輪。", "tags": ["L15", "第三次複習"]}
+]}
