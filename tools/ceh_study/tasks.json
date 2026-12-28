@@ -1,0 +1,295 @@
+{
+  "format": "studytracker.tasks.v1",
+  "batch_id": "ceh-20270127-v1",
+  "tasks": [
+    {
+      "external_id": "ceh-0127-L16",
+      "subject": "CEH",
+      "title": "研讀 L16｜降低社交工程風險",
+      "planned_for": "2026-12-28",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L16",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L17",
+      "subject": "CEH",
+      "title": "研讀 L17｜用變化點辨認可用性異常",
+      "planned_for": "2026-12-29",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L17",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L18",
+      "subject": "CEH",
+      "title": "研讀 L18｜按瓶頸選擇緩解措施",
+      "planned_for": "2026-12-30",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L18",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L19",
+      "subject": "CEH",
+      "title": "研讀 L19｜工作階段識別值的生命週期",
+      "planned_for": "2026-12-31",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L19",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L20",
+      "subject": "CEH",
+      "title": "研讀 L20｜IDS 與 IPS 的處置差異",
+      "planned_for": "2027-01-01",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L20",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L21",
+      "subject": "CEH",
+      "title": "研讀 L21｜從偵測落差回到邊界證據",
+      "planned_for": "2027-01-04",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L21",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L22",
+      "subject": "CEH",
+      "title": "研讀 L22｜Web 伺服器加固與驗證",
+      "planned_for": "2027-01-05",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L22",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L23",
+      "subject": "CEH",
+      "title": "研讀 L23｜從信任邊界辨認 XSS",
+      "planned_for": "2027-01-06",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L23",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L24",
+      "subject": "CEH",
+      "title": "研讀 L24｜錯誤回應揭露與安全設計",
+      "planned_for": "2027-01-07",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L24",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L25",
+      "subject": "CEH",
+      "title": "研讀 L25｜讓查詢結構和使用者資料分離",
+      "planned_for": "2027-01-08",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L25",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L26",
+      "subject": "CEH",
+      "title": "研讀 L26｜無線接入的集中式認證",
+      "planned_for": "2027-01-11",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L26",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L27",
+      "subject": "CEH",
+      "title": "研讀 L27｜區分裝置管理與 App 控制",
+      "planned_for": "2027-01-12",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L27",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L28",
+      "subject": "CEH",
+      "title": "研讀 L28｜驗證開機信任與現場影響",
+      "planned_for": "2027-01-13",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L28",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L29",
+      "subject": "CEH",
+      "title": "研讀 L29｜雲端身分撤權與查核",
+      "planned_for": "2027-01-14",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L29",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L30",
+      "subject": "CEH",
+      "title": "研讀 L30｜把 PKI 連回端點驗證",
+      "planned_for": "2027-01-15",
+      "description": "接續實讀題號，記下判準與下一題。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L30",
+        "研讀"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L01",
+      "subject": "CEH",
+      "title": "統整 L01｜授權、範圍與責任",
+      "planned_for": "2027-01-18",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L01",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L02",
+      "subject": "CEH",
+      "title": "統整 L02｜公開資料的變動監看",
+      "planned_for": "2027-01-18",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L02",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L03",
+      "subject": "CEH",
+      "title": "統整 L03｜從公開暴露辨認足跡",
+      "planned_for": "2027-01-19",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L03",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L04",
+      "subject": "CEH",
+      "title": "統整 L04｜服務與連接埠",
+      "planned_for": "2027-01-19",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L04",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L05",
+      "subject": "CEH",
+      "title": "統整 L05｜服務橫幅與版本線索",
+      "planned_for": "2027-01-20",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L05",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L06",
+      "subject": "CEH",
+      "title": "統整 L06｜DNS 資料來源與完整性",
+      "planned_for": "2027-01-20",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L06",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L07",
+      "subject": "CEH",
+      "title": "統整 L07｜目錄查詢的權限邊界",
+      "planned_for": "2027-01-21",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L07",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L08",
+      "subject": "CEH",
+      "title": "統整 L08｜弱點分類與設計決策",
+      "planned_for": "2027-01-21",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L08",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L09",
+      "subject": "CEH",
+      "title": "統整 L09｜修補後的結果驗證",
+      "planned_for": "2027-01-22",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L09",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-L10",
+      "subject": "CEH",
+      "title": "統整 L10｜密碼雜湊與鹽值",
+      "planned_for": "2027-01-22",
+      "description": "先閉卷說出判準，再回查原題，記下混淆處。先做未見檢核，再開 Anki CEH。只在 StudyTracker 計時。",
+      "tags": [
+        "L10",
+        "統整"
+      ]
+    },
+    {
+      "external_id": "ceh-0127-final-25",
+      "subject": "CEH",
+      "title": "綜合複習｜優先訂正 L01–L10 統整缺口，串聯後續課次",
+      "planned_for": "2027-01-25",
+      "description": "先閉卷換例，再看 Anki 到期卡。時間到保存未完成項目。"
+    },
+    {
+      "external_id": "ceh-0127-final-26",
+      "subject": "CEH",
+      "title": "考前複習｜高信心錯題與易混淆判準，核對報到通知",
+      "planned_for": "2027-01-26",
+      "description": "先閉卷換例，再看 Anki 到期卡。時間到保存未完成項目。"
+    }
+  ]
+}

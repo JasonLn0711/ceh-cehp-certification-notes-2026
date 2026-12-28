@@ -2,7 +2,7 @@
 
 > **現行教學課序**　請開啟[原題導向六週 30 堂](original-question-course-2026-12-09/README.md)。本頁提供獨立的 36 題診斷、個人補強、間隔複習與應考驗收。
 
-[StudyTracker 與 Anki 協作提案](studytracker-anki-2026-12-28.md)說明計時、記憶卡及獨立複測如何分工，尚待確認。
+[StudyTracker 與 Anki 本機協作](studytracker-anki-2026-12-28.md)說明計時、記憶卡及獨立複測如何分工。1/18–24 統整 L01–L10，1/25 起綜合複習。
 
 ## 從頭開始本輪學習
 
