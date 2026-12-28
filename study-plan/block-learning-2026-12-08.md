@@ -2,6 +2,8 @@
 
 > **現行教學課序**　請開啟[原題導向六週 30 堂](original-question-course-2026-12-09/README.md)。本頁提供獨立的 36 題診斷、個人補強、間隔複習與應考驗收。
 
+[StudyTracker 與 Anki 協作提案](studytracker-anki-2026-12-28.md)說明計時、記憶卡及獨立複測如何分工，尚待確認。
+
 ## 從頭開始本輪學習
 
 先從[36 題閉卷診斷](block-learning/00-學習入口.md)逐題作答，依結果進入 M01–M20 的弱點補強與間隔複測。考前核對 153 個考綱細項、錯題訂正、兩份完整模考及各領域樣本，門檻見[應考驗收](block-learning/02-適應式排程.md)。本輪掌握度從未診斷開始；重啟前的匯入資料保存在私人目錄的 `history-before-restart-2026-12-08/imports.tsv`。[Kairos 教材維護入口](../../kairos-learning/docs/ceh-bilingual-publishing-plan.zh-tw.md)。
