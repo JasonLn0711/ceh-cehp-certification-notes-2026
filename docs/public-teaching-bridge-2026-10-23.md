@@ -223,3 +223,9 @@ M04-01 adopts public content version **v2.0.0** as the explicit naming baseline 
 ## November 9 — supplied-source study connection
 
 [Mock-note connection map](../notes/2026-11-09-ceh-v13-mock-exams/connections.md) links twenty module guides, existing private learner-state ownership and current Kairos M05-C04 authored material. This task organizes local study references; Kairos retains public content/release ownership and no supplied exam questions are published by this capture.
+
+## M04-09｜其他列舉 — 2026-11-07
+
+[完整雙語來源與審閱](../source/2026-11-07-m04-09/README.md)涵蓋 NTP、IPsec／IKE、VoIP／SIP、IPv6、BGP，並補充 Telnet／TFTP。九節、一個合成整合案例與單題參考答案，按服務目的、操作、可見資訊、證據界線、防護與驗證連貫教學。新 stable ID CEH26-M04-C09 及 m04-09 目標短網址沿既有映射；舊版歷史保持。
+
+[發布回執](m04-09-2026-11-07-publication.md)分開記錄完整稿、雙語審閱、工程測試、正式部署及內容讀回。準備稿不代表已發布；私人交付、筆記、Q&A、理解與作答仍留在私人正本，下一單元 M04-10 保持待教學／發布。
